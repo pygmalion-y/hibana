@@ -1,0 +1,19 @@
+{
+export = 0;
+glyphname = lmod;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+alignment = -1;
+pos = (0,517);
+ref = l;
+scale = (0.5,0.5);
+}
+);
+width = 124;
+}
+);
+unicode = 737;
+}

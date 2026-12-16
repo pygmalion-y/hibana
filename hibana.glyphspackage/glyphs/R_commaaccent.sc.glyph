@@ -1,0 +1,20 @@
+{
+glyphname = Rcommaaccent.sc;
+kernLeft = H.sc;
+kernRight = R.sc;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+ref = R.sc;
+},
+{
+pos = (-65,0);
+ref = commaaccentcomb;
+}
+);
+width = 612;
+}
+);
+}

@@ -1,0 +1,21 @@
+{
+glyphname = Oslashacute;
+kernLeft = C;
+kernRight = D;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+ref = Oslash;
+},
+{
+pos = (102,248);
+ref = acutecomb;
+}
+);
+width = 824;
+}
+);
+unicode = 510;
+}

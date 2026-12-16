@@ -1,0 +1,20 @@
+{
+glyphname = uogonek.sc;
+kernLeft = U.sc;
+kernRight = U.sc;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+ref = U.sc;
+},
+{
+pos = (-39,-11);
+ref = ogonekcomb;
+}
+);
+width = 621;
+}
+);
+}

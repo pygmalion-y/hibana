@@ -1,0 +1,26 @@
+{
+glyphname = "Shcha-cy.sc";
+kernLeft = H.sc;
+kernRight = "De-cy.sc";
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+closed = 1;
+nodes = (
+(862,-130,l),
+(862,90,l),
+(777,90,l),
+(777,-130,l)
+);
+},
+{
+ref = "Sha-cy.sc";
+}
+);
+width = 944;
+}
+);
+metricLeft = H.sc;
+}

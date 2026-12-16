@@ -1,0 +1,23 @@
+{
+glyphname = "o-cy";
+kernLeft = c;
+kernRight = b;
+layers = (
+{
+anchors = (
+{
+name = top;
+pos = (314,504);
+}
+);
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+ref = o;
+}
+);
+width = 627;
+}
+);
+unicode = 1086;
+}

@@ -1,0 +1,18 @@
+{
+glyphname = twosuperior;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+pos = (0,584);
+ref = twoinferior;
+}
+);
+width = 378;
+}
+);
+metricLeft = two;
+metricRight = two;
+unicode = 178;
+}

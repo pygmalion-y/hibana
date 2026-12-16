@@ -1,0 +1,23 @@
+{
+glyphname = zero.osf.zero;
+kernLeft = zero.osf;
+kernRight = zero.osf;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+alignment = -1;
+ref = zero.osf;
+},
+{
+alignment = -1;
+pos = (10,-17);
+ref = _slash.zero;
+scale = (0.8,0.8);
+}
+);
+width = 572;
+}
+);
+}

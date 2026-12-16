@@ -1,0 +1,21 @@
+{
+glyphname = "iishort-cy";
+kernLeft = m;
+kernRight = u;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+ref = "ii-cy";
+},
+{
+pos = (36,0);
+ref = "brevecomb-cy";
+}
+);
+width = 666;
+}
+);
+unicode = 1081;
+}

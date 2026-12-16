@@ -1,0 +1,25 @@
+{
+glyphname = oneseventh;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+ref = one.numr;
+},
+{
+pos = (227,0);
+ref = fraction;
+},
+{
+pos = (523,0);
+ref = seven.dnom;
+}
+);
+width = 851;
+}
+);
+metricLeft = one.numr;
+metricRight = one.numr;
+unicode = 8528;
+}

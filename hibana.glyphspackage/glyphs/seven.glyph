@@ -1,0 +1,35 @@
+{
+glyphname = seven;
+kernLeft = seven;
+kernRight = seven;
+layers = (
+{
+annotations = (
+{
+pos = (225.63,343.861);
+text = heavy;
+type = Text;
+}
+);
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+closed = 1;
+nodes = (
+(211,0,l),
+(451,554,ls),
+(488,639,o),
+(503,685,o),
+(503,752,c),
+(12,752,l),
+(12,662,l),
+(393,662,l),
+(106,0,l)
+);
+}
+);
+width = 523;
+}
+);
+unicode = 55;
+}

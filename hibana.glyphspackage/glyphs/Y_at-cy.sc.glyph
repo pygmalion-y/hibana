@@ -1,0 +1,27 @@
+{
+glyphname = "Yat-cy.sc";
+kernLeft = "Yat-cy.sc";
+kernRight = "Softsign-cy.sc";
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+closed = 1;
+nodes = (
+(438,416,l),
+(438,506,l),
+(67,506,l),
+(67,416,l)
+);
+},
+{
+pos = (110,0);
+ref = "Softsign-cy.sc";
+}
+);
+width = 735;
+}
+);
+metricRight = "Softsign-cy.sc";
+}

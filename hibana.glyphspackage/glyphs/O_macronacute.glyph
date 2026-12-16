@@ -1,0 +1,25 @@
+{
+glyphname = Omacronacute;
+kernLeft = C;
+kernRight = D;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+ref = O;
+},
+{
+pos = (105,248);
+ref = macroncomb;
+},
+{
+pos = (90,425);
+ref = acutecomb;
+}
+);
+width = 800;
+}
+);
+unicode = 7762;
+}

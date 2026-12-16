@@ -1,0 +1,28 @@
+{
+glyphname = macroncomb_acutecomb;
+layers = (
+{
+anchors = (
+{
+name = _top;
+pos = (303,504);
+},
+{
+name = top;
+pos = (303,886);
+}
+);
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+ref = macroncomb;
+},
+{
+pos = (-15,177);
+ref = acutecomb;
+}
+);
+width = 600;
+}
+);
+}

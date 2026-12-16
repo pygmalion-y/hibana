@@ -1,0 +1,21 @@
+{
+glyphname = IJ;
+kernLeft = B;
+kernRight = J;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+ref = I;
+},
+{
+pos = (249,0);
+ref = J;
+}
+);
+width = 658;
+}
+);
+unicode = 306;
+}

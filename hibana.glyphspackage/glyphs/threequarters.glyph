@@ -1,0 +1,27 @@
+{
+glyphname = threequarters;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+alignment = -1;
+ref = three.numr;
+},
+{
+pos = (346,0);
+ref = fraction;
+},
+{
+alignment = -1;
+pos = (542,0);
+ref = four.dnom;
+}
+);
+width = 931;
+}
+);
+metricLeft = three.numr;
+metricRight = three.numr;
+unicode = 190;
+}

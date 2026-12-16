@@ -1,0 +1,23 @@
+{
+glyphname = underscore;
+kernLeft = underscore;
+kernRight = underscore;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+closed = 1;
+nodes = (
+(581,-127,l),
+(581,-35,l),
+(10,-35,l),
+(10,-127,l)
+);
+}
+);
+width = 591;
+}
+);
+unicode = 95;
+}

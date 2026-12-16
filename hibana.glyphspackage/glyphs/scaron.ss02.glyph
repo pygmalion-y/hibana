@@ -1,0 +1,20 @@
+{
+glyphname = scaron.ss02;
+kernLeft = s;
+kernRight = s;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+ref = s.ss02;
+},
+{
+pos = (-12,0);
+ref = caroncomb;
+}
+);
+width = 570;
+}
+);
+}

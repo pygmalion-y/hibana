@@ -1,0 +1,29 @@
+{
+glyphname = ellipsis;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+ref = period;
+},
+{
+ref = period;
+},
+{
+ref = period;
+},
+{
+pos = (219,0);
+ref = period;
+},
+{
+pos = (438,0);
+ref = period;
+}
+);
+width = 659;
+}
+);
+unicode = 8230;
+}

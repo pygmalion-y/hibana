@@ -1,0 +1,25 @@
+{
+glyphname = "Ya-cy";
+kernLeft = Iacyrillic;
+kernRight = H;
+layers = (
+{
+anchors = (
+{
+name = top;
+pos = (329,752);
+}
+);
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+pos = (660,0);
+ref = R;
+scale = (-1,1);
+}
+);
+width = 660;
+}
+);
+unicode = 1071;
+}

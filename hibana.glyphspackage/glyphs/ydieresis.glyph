@@ -1,0 +1,21 @@
+{
+glyphname = ydieresis;
+kernLeft = y;
+kernRight = v;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+ref = y;
+},
+{
+pos = (-10,0);
+ref = dieresiscomb;
+}
+);
+width = 591;
+}
+);
+unicode = 255;
+}

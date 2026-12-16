@@ -1,0 +1,53 @@
+{
+glyphname = tau;
+kernLeft = tau;
+kernRight = tau;
+layers = (
+{
+hints = (
+{
+horizontal = 1;
+origin = (0,2);
+target = (0,7);
+type = Stem;
+},
+{
+origin = (0,8);
+target = (0,5);
+type = Stem;
+}
+);
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+closed = 1;
+nodes = (
+(386,0,l),
+(382,95,l),
+(345,93,ls),
+(312,91,o),
+(292,113,o),
+(292,228,cs),
+(292,504,l),
+(201,504,l),
+(201,235,ls),
+(201,44,o),
+(234,0,o),
+(341,0,cs)
+);
+},
+{
+closed = 1;
+nodes = (
+(451,424,l),
+(451,504,l),
+(41,504,l),
+(41,424,l)
+);
+}
+);
+width = 492;
+}
+);
+unicode = 964;
+}

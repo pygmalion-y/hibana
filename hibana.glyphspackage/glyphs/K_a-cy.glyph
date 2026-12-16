@@ -1,0 +1,60 @@
+{
+glyphname = "Ka-cy";
+kernLeft = B;
+kernRight = K;
+layers = (
+{
+anchors = (
+{
+name = bottomright;
+pos = (672,0);
+},
+{
+name = top;
+pos = (346,752);
+}
+);
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+closed = 1;
+nodes = (
+(625,752,l),
+(507,752,l),
+(137,366,l),
+(223,331,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(172,0,l),
+(172,752,l),
+(78,752,l),
+(78,0,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(649,0,l),
+(255,418,l),
+(184,361,l),
+(527,0,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(274,330,l),
+(274,420,l),
+(89,420,l),
+(89,330,l)
+);
+}
+);
+width = 692;
+}
+);
+unicode = 1050;
+}

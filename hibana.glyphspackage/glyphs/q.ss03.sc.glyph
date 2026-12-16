@@ -1,0 +1,41 @@
+{
+glyphname = q.ss03.sc;
+kernLeft = O.sc;
+kernRight = O.sc;
+layers = (
+{
+anchors = (
+{
+name = bottom;
+pos = (404,0);
+},
+{
+name = top;
+pos = (404,752);
+}
+);
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+closed = 1;
+nodes = (
+(649,-46,l),
+(542,48,o),
+(507,85,o),
+(470,167,c),
+(357,167,l),
+(421,52,o),
+(439,31,o),
+(519,-46,c)
+);
+},
+{
+ref = O.sc;
+}
+);
+width = 732;
+}
+);
+metricLeft = O.sc;
+metricRight = O.sc;
+}

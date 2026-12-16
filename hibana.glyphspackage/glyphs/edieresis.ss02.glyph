@@ -1,0 +1,20 @@
+{
+glyphname = edieresis.ss02;
+kernLeft = c;
+kernRight = e;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+ref = e.ss02;
+},
+{
+pos = (9,0);
+ref = dieresiscomb;
+}
+);
+width = 619;
+}
+);
+}

@@ -1,0 +1,23 @@
+{
+glyphname = Omicrontonos;
+kernLeft = Omicrontonos;
+kernRight = D;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+pos = (70,0);
+ref = Omicron;
+},
+{
+pos = (-141,0);
+ref = tonos.case;
+}
+);
+width = 870;
+}
+);
+metricLeft = "=+70";
+unicode = 908;
+}

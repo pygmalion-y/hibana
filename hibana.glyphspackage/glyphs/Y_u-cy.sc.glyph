@@ -1,0 +1,50 @@
+{
+glyphname = "Yu-cy.sc";
+kernLeft = H.sc;
+kernRight = O.sc;
+layers = (
+{
+anchors = (
+{
+name = top;
+pos = (529,575);
+}
+);
+hints = (
+{
+horizontal = 1;
+origin = (0,3);
+target = (0,2);
+type = Stem;
+},
+{
+origin = (0,3);
+target = (0,0);
+type = Stem;
+}
+);
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+closed = 1;
+nodes = (
+(323,245,l),
+(323,335,l),
+(119,335,l),
+(119,245,l)
+);
+},
+{
+ref = I.sc;
+},
+{
+pos = (180,0);
+ref = O.sc;
+}
+);
+width = 912;
+}
+);
+metricLeft = H.sc;
+metricRight = O.sc;
+}

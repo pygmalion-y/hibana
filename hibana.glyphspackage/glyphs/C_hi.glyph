@@ -1,0 +1,17 @@
+{
+glyphname = Chi;
+kernLeft = X;
+kernRight = X;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+ref = X;
+}
+);
+width = 783;
+}
+);
+unicode = 935;
+}

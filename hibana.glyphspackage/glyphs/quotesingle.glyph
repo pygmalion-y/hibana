@@ -1,0 +1,23 @@
+{
+glyphname = quotesingle;
+kernLeft = quotesingle;
+kernRight = quotesingle;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+closed = 1;
+nodes = (
+(129,492,l),
+(157,772,l),
+(51,772,l),
+(61,492,l)
+);
+}
+);
+width = 192;
+}
+);
+unicode = 39;
+}

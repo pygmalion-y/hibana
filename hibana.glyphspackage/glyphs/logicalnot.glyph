@@ -1,0 +1,23 @@
+{
+glyphname = logicalnot;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+closed = 1;
+nodes = (
+(467,342,l),
+(467,166,l),
+(549,166,l),
+(549,421,l),
+(35,421,l),
+(35,342,l)
+);
+}
+);
+width = 584;
+}
+);
+unicode = 172;
+}

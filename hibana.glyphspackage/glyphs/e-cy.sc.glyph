@@ -1,0 +1,26 @@
+{
+glyphname = "e-cy.sc";
+kernLeft = O.sc;
+kernRight = O.sc;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+closed = 1;
+nodes = (
+(426,251,l),
+(426,341,l),
+(97,341,l),
+(97,251,l)
+);
+},
+{
+ref = C.sc;
+}
+);
+width = 620;
+}
+);
+metricLeft = C.sc;
+}

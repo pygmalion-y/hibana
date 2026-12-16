@@ -1,0 +1,22 @@
+{
+export = 0;
+glyphname = "iJung-ko";
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+closed = 1;
+nodes = (
+(690,265,l),
+(784,265,l),
+(784,870,l),
+(690,870,l)
+);
+}
+);
+width = 1000;
+}
+);
+unicode = 4469;
+}

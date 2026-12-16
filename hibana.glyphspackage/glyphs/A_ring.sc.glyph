@@ -1,0 +1,20 @@
+{
+glyphname = Aring.sc;
+kernLeft = A.sc;
+kernRight = A.sc;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+ref = A.sc;
+},
+{
+pos = (34,71);
+ref = ringcomb;
+}
+);
+width = 632;
+}
+);
+}

@@ -1,0 +1,33 @@
+{
+glyphname = "Hardsign-cy.sc";
+kernLeft = "Hardsign-cy.sc";
+kernRight = "Softsign-cy.sc";
+layers = (
+{
+anchors = (
+{
+name = top;
+pos = (402,575);
+}
+);
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+closed = 1;
+nodes = (
+(205,490,l),
+(205,575,l),
+(65,575,l),
+(65,490,l)
+);
+},
+{
+pos = (110,0);
+ref = "Softsign-cy.sc";
+}
+);
+width = 735;
+}
+);
+metricRight = "Softsign-cy.sc";
+}

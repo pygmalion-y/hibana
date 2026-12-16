@@ -1,0 +1,29 @@
+{
+glyphname = kaiSymbol.sc;
+kernLeft = H.sc;
+kernRight = K.sc;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+closed = 1;
+nodes = (
+(580,0,l),
+(267,332,l),
+(196,275,l),
+(456,2,l),
+(351,-102,l),
+(415,-166,l)
+);
+},
+{
+ref = K.sc;
+}
+);
+width = 633;
+}
+);
+metricLeft = H.sc;
+metricRight = K.sc;
+}

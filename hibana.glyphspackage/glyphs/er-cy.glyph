@@ -1,0 +1,17 @@
+{
+glyphname = "er-cy";
+kernLeft = m;
+kernRight = b;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+ref = p;
+}
+);
+width = 639;
+}
+);
+unicode = 1088;
+}

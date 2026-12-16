@@ -1,0 +1,35 @@
+{
+glyphname = "ge-cy";
+kernLeft = m;
+kernRight = gecyrillic;
+layers = (
+{
+anchors = (
+{
+name = bottomright;
+pos = (493,0);
+},
+{
+name = top;
+pos = (257,504);
+}
+);
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+closed = 1;
+nodes = (
+(169,0,l),
+(169,424,l),
+(473,424,l),
+(473,504,l),
+(78,504,l),
+(78,0,l)
+);
+}
+);
+width = 513;
+}
+);
+unicode = 1075;
+}

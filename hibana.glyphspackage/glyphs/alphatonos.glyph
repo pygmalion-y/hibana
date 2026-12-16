@@ -1,0 +1,21 @@
+{
+glyphname = alphatonos;
+kernLeft = c;
+kernRight = alpha;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+ref = alpha;
+},
+{
+pos = (28,0);
+ref = tonos;
+}
+);
+width = 696;
+}
+);
+unicode = 940;
+}

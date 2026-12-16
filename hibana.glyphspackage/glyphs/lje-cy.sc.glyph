@@ -1,0 +1,24 @@
+{
+glyphname = "lje-cy.sc";
+kernLeft = "De-cy.sc";
+kernRight = "Softsign-cy.sc";
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+alignment = -1;
+pos = (419,0);
+ref = "Softsign-cy.sc";
+},
+{
+alignment = -1;
+ref = "El-cy.sc";
+}
+);
+width = 1044;
+}
+);
+metricLeft = "El-cy.sc";
+metricRight = "Softsign-cy.sc";
+}

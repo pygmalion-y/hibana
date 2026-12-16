@@ -1,0 +1,25 @@
+{
+glyphname = "tse-cy.loclBGR";
+kernLeft = u;
+kernRight = decyrillic;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+closed = 1;
+nodes = (
+(622,-130,l),
+(622,80,l),
+(539,80,l),
+(539,-130,l)
+);
+},
+{
+ref = u;
+}
+);
+width = 674;
+}
+);
+}

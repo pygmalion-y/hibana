@@ -1,0 +1,21 @@
+{
+glyphname = "gje-cy";
+kernLeft = m;
+kernRight = gecyrillic;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+ref = "ge-cy";
+},
+{
+pos = (-53,0);
+ref = acutecomb;
+}
+);
+width = 513;
+}
+);
+unicode = 1107;
+}

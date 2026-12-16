@@ -1,0 +1,20 @@
+{
+glyphname = "iigrave-cy.loclBGR";
+kernLeft = u;
+kernRight = u;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+ref = "ii-cy.loclBGR";
+},
+{
+pos = (8,0);
+ref = gravecomb;
+}
+);
+width = 636;
+}
+);
+}

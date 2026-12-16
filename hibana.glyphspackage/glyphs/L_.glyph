@@ -1,0 +1,43 @@
+{
+glyphname = L;
+kernLeft = B;
+kernRight = L;
+layers = (
+{
+anchors = (
+{
+name = bottom;
+pos = (282,0);
+},
+{
+name = center;
+pos = (282,376);
+},
+{
+name = top;
+pos = (125,752);
+},
+{
+name = topright;
+pos = (354,601);
+}
+);
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+closed = 1;
+nodes = (
+(533,0,l),
+(533,90,l),
+(172,90,l),
+(172,752,l),
+(78,752,l),
+(78,0,l)
+);
+}
+);
+width = 564;
+}
+);
+unicode = 76;
+}

@@ -1,0 +1,23 @@
+{
+glyphname = Omicron;
+kernLeft = C;
+kernRight = D;
+layers = (
+{
+anchors = (
+{
+name = topleft;
+pos = (80,752);
+}
+);
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+ref = O;
+}
+);
+width = 800;
+}
+);
+unicode = 927;
+}

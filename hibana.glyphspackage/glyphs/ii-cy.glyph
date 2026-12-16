@@ -1,0 +1,51 @@
+{
+glyphname = "ii-cy";
+kernLeft = m;
+kernRight = u;
+layers = (
+{
+anchors = (
+{
+name = bottomright;
+pos = (646,0);
+},
+{
+name = top;
+pos = (333,504);
+}
+);
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+closed = 1;
+nodes = (
+(588,0,l),
+(588,504,l),
+(497,504,l),
+(497,0,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(169,0,l),
+(169,504,l),
+(78,504,l),
+(78,0,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(169,0,l),
+(497,375,l),
+(497,504,l),
+(169,129,l)
+);
+}
+);
+width = 666;
+}
+);
+unicode = 1080;
+}

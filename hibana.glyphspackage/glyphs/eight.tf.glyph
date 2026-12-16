@@ -1,0 +1,16 @@
+{
+glyphname = eight.tf;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+alignment = -1;
+pos = (40,0);
+ref = eight;
+}
+);
+width = 700;
+}
+);
+}

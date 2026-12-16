@@ -1,0 +1,53 @@
+{
+glyphname = kgreenlandic;
+kernLeft = m;
+kernRight = k;
+layers = (
+{
+anchors = (
+{
+name = bottom;
+pos = (285,0);
+},
+{
+name = top;
+pos = (285,782);
+}
+);
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+closed = 1;
+nodes = (
+(526,504,l),
+(404,504,l),
+(125,265,l),
+(125,153,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(169,0,l),
+(169,504,l),
+(78,504,l),
+(78,0,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(541,0,l),
+(249,339,l),
+(184,287,l),
+(435,0,l)
+);
+}
+);
+width = 570;
+}
+);
+metricLeft = k;
+metricRight = k;
+unicode = 312;
+}

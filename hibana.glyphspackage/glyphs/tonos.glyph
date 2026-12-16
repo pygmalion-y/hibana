@@ -1,0 +1,21 @@
+{
+glyphname = tonos;
+layers = (
+{
+anchors = (
+{
+name = _top;
+pos = (309.5,504);
+}
+);
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+ref = acutecomb;
+}
+);
+width = 600;
+}
+);
+unicode = 900;
+}

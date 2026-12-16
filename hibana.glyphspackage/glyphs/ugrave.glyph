@@ -1,0 +1,21 @@
+{
+glyphname = ugrave;
+kernLeft = u;
+kernRight = u;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+ref = u;
+},
+{
+pos = (9,0);
+ref = gravecomb;
+}
+);
+width = 636;
+}
+);
+unicode = 249;
+}

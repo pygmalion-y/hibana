@@ -1,0 +1,21 @@
+{
+glyphname = wacute;
+kernLeft = w;
+kernRight = w;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+ref = w;
+},
+{
+pos = (106,0);
+ref = acutecomb;
+}
+);
+width = 832;
+}
+);
+unicode = 7811;
+}

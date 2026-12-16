@@ -1,0 +1,50 @@
+{
+glyphname = iota;
+kernLeft = u;
+kernRight = iota;
+layers = (
+{
+anchors = (
+{
+name = top;
+pos = (124,504);
+}
+);
+hints = (
+{
+horizontal = 1;
+origin = (0,2);
+target = (0,7);
+type = Stem;
+},
+{
+origin = (0,8);
+target = (0,5);
+type = Stem;
+}
+);
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+closed = 1;
+nodes = (
+(263,0,l),
+(259,95,l),
+(222,93,ls),
+(189,91,o),
+(169,113,o),
+(169,228,cs),
+(169,504,l),
+(78,504,l),
+(78,235,ls),
+(78,44,o),
+(111,0,o),
+(218,0,cs)
+);
+}
+);
+width = 287;
+}
+);
+unicode = 953;
+}

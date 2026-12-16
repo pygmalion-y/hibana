@@ -1,0 +1,16 @@
+{
+glyphname = "a-cy.ss01";
+kernLeft = c;
+kernRight = u;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+ref = a.ss01;
+}
+);
+width = 638;
+}
+);
+}

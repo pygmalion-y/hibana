@@ -1,0 +1,31 @@
+{
+glyphname = period;
+kernLeft = comma;
+kernRight = comma;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+closed = 1;
+nodes = (
+(148,-14,o),
+(178,15,o),
+(178,53,cs),
+(178,91,o),
+(148,120,o),
+(111,120,cs),
+(74,120,o),
+(43,91,o),
+(43,53,cs),
+(43,15,o),
+(74,-14,o),
+(111,-14,cs)
+);
+}
+);
+width = 221;
+}
+);
+unicode = 46;
+}

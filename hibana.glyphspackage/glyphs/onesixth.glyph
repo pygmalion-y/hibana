@@ -1,0 +1,26 @@
+{
+glyphname = onesixth;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+ref = one.numr;
+},
+{
+pos = (227,0);
+ref = fraction;
+},
+{
+alignment = -1;
+pos = (473,0);
+ref = six.dnom;
+}
+);
+width = 881;
+}
+);
+metricLeft = one.numr;
+metricRight = one.numr;
+unicode = 8537;
+}

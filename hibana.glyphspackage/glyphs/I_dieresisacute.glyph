@@ -1,0 +1,25 @@
+{
+glyphname = Idieresisacute;
+kernLeft = B;
+kernRight = H;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+ref = I;
+},
+{
+pos = (-173,248);
+ref = dieresiscomb;
+},
+{
+pos = (-182,449);
+ref = acutecomb;
+}
+);
+width = 256;
+}
+);
+unicode = 7726;
+}

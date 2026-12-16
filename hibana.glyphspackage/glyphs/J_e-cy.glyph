@@ -1,0 +1,17 @@
+{
+glyphname = "Je-cy";
+kernLeft = J;
+kernRight = J;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+ref = J;
+}
+);
+width = 409;
+}
+);
+unicode = 1032;
+}

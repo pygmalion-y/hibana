@@ -1,0 +1,20 @@
+{
+glyphname = ndotbelow.sc;
+kernLeft = H.sc;
+kernRight = H.sc;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+ref = N.sc;
+},
+{
+pos = (58,0);
+ref = dotbelowcomb;
+}
+);
+width = 726;
+}
+);
+}

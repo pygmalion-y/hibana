@@ -1,0 +1,93 @@
+{
+glyphname = p;
+kernLeft = m;
+kernRight = b;
+layers = (
+{
+anchors = (
+{
+name = bottom;
+pos = (320,0);
+},
+{
+name = top;
+pos = (320,504);
+}
+);
+hints = (
+{
+horizontal = 1;
+origin = (1,11);
+target = (0,4);
+type = Stem;
+},
+{
+horizontal = 1;
+origin = (0,14);
+target = (1,5);
+type = Stem;
+},
+{
+horizontal = 1;
+origin = (0,15);
+target = (1,5);
+type = Stem;
+},
+{
+origin = (0,16);
+target = (0,0);
+type = Stem;
+},
+{
+origin = (1,8);
+target = (0,7);
+type = Stem;
+}
+);
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+closed = 1;
+nodes = (
+(170,-278,l),
+(170,59,l),
+(201,18,o),
+(262,-14,o),
+(338,-14,cs),
+(516,-14,o),
+(599,125,o),
+(599,255,cs),
+(599,386,o),
+(516,524,o),
+(338,524,cs),
+(262,524,o),
+(201,488,o),
+(170,450,c),
+(170,504,l),
+(78,504,l),
+(78,-278,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(226,79,o),
+(170,147,o),
+(170,255,cs),
+(170,363,o),
+(226,431,o),
+(338,434,cs),
+(452,437,o),
+(506,365,o),
+(506,255,cs),
+(506,146,o),
+(452,73,o),
+(338,76,cs)
+);
+}
+);
+width = 639;
+}
+);
+unicode = 112;
+}

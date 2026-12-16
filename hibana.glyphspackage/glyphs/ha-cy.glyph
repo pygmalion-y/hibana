@@ -1,0 +1,23 @@
+{
+glyphname = "ha-cy";
+kernLeft = x;
+kernRight = x;
+layers = (
+{
+anchors = (
+{
+name = bottomright;
+pos = (564,0);
+}
+);
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+ref = x;
+}
+);
+width = 584;
+}
+);
+unicode = 1093;
+}

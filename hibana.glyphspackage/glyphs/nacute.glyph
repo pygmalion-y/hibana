@@ -1,0 +1,21 @@
+{
+glyphname = nacute;
+kernLeft = m;
+kernRight = a;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+ref = n;
+},
+{
+pos = (10,18);
+ref = acutecomb;
+}
+);
+width = 637;
+}
+);
+unicode = 324;
+}

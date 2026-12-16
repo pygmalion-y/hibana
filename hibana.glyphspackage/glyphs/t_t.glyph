@@ -1,0 +1,23 @@
+{
+glyphname = t_t;
+kernLeft = t;
+kernRight = t;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+ref = t;
+},
+{
+alignment = -1;
+pos = (295,0);
+ref = t;
+}
+);
+width = 702;
+}
+);
+metricLeft = t;
+metricRight = t;
+}

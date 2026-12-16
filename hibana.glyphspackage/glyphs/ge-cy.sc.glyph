@@ -1,0 +1,35 @@
+{
+glyphname = "ge-cy.sc";
+kernLeft = H.sc;
+kernRight = "Ge-cy.sc";
+layers = (
+{
+anchors = (
+{
+name = bottomright;
+pos = (525,0);
+},
+{
+name = top;
+pos = (273,575);
+}
+);
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+closed = 1;
+nodes = (
+(189,0,l),
+(189,484,l),
+(470,484,l),
+(470,575,l),
+(95,575,l),
+(95,0,l)
+);
+}
+);
+width = 545;
+}
+);
+metricLeft = H.sc;
+}

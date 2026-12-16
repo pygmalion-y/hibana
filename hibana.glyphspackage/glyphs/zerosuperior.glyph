@@ -1,0 +1,18 @@
+{
+glyphname = zerosuperior;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+pos = (0,584);
+ref = zeroinferior;
+}
+);
+width = 444;
+}
+);
+metricLeft = zero;
+metricRight = zero;
+unicode = 8304;
+}

@@ -1,0 +1,20 @@
+{
+glyphname = gcommaaccent.ss02;
+kernLeft = g;
+kernRight = g;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+ref = g.ss02;
+},
+{
+pos = (-42,0);
+ref = commaturnedabovecomb;
+}
+);
+width = 641;
+}
+);
+}

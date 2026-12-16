@@ -1,0 +1,40 @@
+{
+glyphname = Xi.sc;
+kernLeft = Xi.sc;
+kernRight = E.sc;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+closed = 1;
+nodes = (
+(528,0,l),
+(528,90,l),
+(70,90,l),
+(70,0,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(528,485,l),
+(528,575,l),
+(70,575,l),
+(70,485,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(478,250,l),
+(478,340,l),
+(120,340,l),
+(120,250,l)
+);
+}
+);
+width = 598;
+}
+);
+}

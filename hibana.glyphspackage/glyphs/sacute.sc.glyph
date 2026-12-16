@@ -1,0 +1,20 @@
+{
+glyphname = sacute.sc;
+kernLeft = S.sc;
+kernRight = S.sc;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+ref = S.sc;
+},
+{
+pos = (1,71);
+ref = acutecomb;
+}
+);
+width = 624;
+}
+);
+}

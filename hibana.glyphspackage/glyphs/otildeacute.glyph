@@ -1,0 +1,25 @@
+{
+glyphname = otildeacute;
+kernLeft = c;
+kernRight = b;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+ref = o;
+},
+{
+pos = (13,0);
+ref = tildecomb;
+},
+{
+pos = (4,188);
+ref = acutecomb;
+}
+);
+width = 627;
+}
+);
+unicode = 7757;
+}

@@ -1,0 +1,25 @@
+{
+glyphname = udieresismacron;
+kernLeft = u;
+kernRight = u;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+ref = u;
+},
+{
+pos = (17,0);
+ref = dieresiscomb;
+},
+{
+pos = (23,201);
+ref = macroncomb;
+}
+);
+width = 636;
+}
+);
+unicode = 470;
+}

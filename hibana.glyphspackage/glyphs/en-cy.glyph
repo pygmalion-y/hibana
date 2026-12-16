@@ -1,0 +1,55 @@
+{
+glyphname = "en-cy";
+kernLeft = m;
+kernRight = u;
+layers = (
+{
+anchors = (
+{
+name = bottomright;
+pos = (615,0);
+}
+);
+hints = (
+{
+horizontal = 1;
+origin = (0,1);
+target = (0,8);
+type = Stem;
+},
+{
+origin = (0,11);
+target = (0,0);
+type = Stem;
+},
+{
+origin = (0,3);
+target = (0,4);
+type = Stem;
+}
+);
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+closed = 1;
+nodes = (
+(169,0,l),
+(169,223,l),
+(466,223,l),
+(466,0,l),
+(557,0,l),
+(557,504,l),
+(466,504,l),
+(466,308,l),
+(169,308,l),
+(169,504,l),
+(78,504,l),
+(78,0,l)
+);
+}
+);
+width = 635;
+}
+);
+unicode = 1085;
+}

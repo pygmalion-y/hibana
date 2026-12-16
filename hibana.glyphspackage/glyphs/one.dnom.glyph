@@ -1,0 +1,15 @@
+{
+glyphname = one.dnom;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+pos = (0,131);
+ref = oneinferior;
+}
+);
+width = 227;
+}
+);
+}

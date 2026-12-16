@@ -1,0 +1,26 @@
+{
+glyphname = "E-cy";
+kernLeft = C;
+kernRight = C;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+closed = 1;
+nodes = (
+(476,341,l),
+(476,431,l),
+(147,431,l),
+(147,341,l)
+);
+},
+{
+ref = C;
+}
+);
+width = 706;
+}
+);
+unicode = 1028;
+}

@@ -1,0 +1,28 @@
+{
+glyphname = gravecomb_macroncomb;
+layers = (
+{
+anchors = (
+{
+name = _top;
+pos = (304,504);
+},
+{
+name = top;
+pos = (304,878);
+}
+);
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+ref = gravecomb;
+},
+{
+pos = (15,210);
+ref = macroncomb;
+}
+);
+width = 600;
+}
+);
+}

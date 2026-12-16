@@ -1,0 +1,26 @@
+{
+glyphname = "hardsign-cy.loclBGR";
+kernLeft = hardsigncyrillic;
+kernRight = "softsign-cyBGR";
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+closed = 1;
+nodes = (
+(162,421,l),
+(162,504,l),
+(30,504,l),
+(30,421,l)
+);
+},
+{
+pos = (84,0);
+ref = "softsign-cy.loclBGR";
+}
+);
+width = 622;
+}
+);
+}

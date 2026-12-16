@@ -1,0 +1,25 @@
+{
+glyphname = "el-cy.loclBGR";
+kernLeft = "el-cyBGR";
+kernRight = "el-cyBGR";
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+closed = 1;
+nodes = (
+(540,0,l),
+(337,504,l),
+(235,504,l),
+(27,0,l),
+(125,0,l),
+(286,398,l),
+(447,0,l)
+);
+}
+);
+width = 567;
+}
+);
+}

@@ -1,0 +1,20 @@
+{
+glyphname = ygrave.sc;
+kernLeft = Y.sc;
+kernRight = Y.sc;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+ref = Y.sc;
+},
+{
+pos = (-12,71);
+ref = gravecomb;
+}
+);
+width = 593;
+}
+);
+}

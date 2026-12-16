@@ -1,0 +1,27 @@
+{
+glyphname = tbar.sc;
+kernLeft = T.sc;
+kernRight = T.sc;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+closed = 1;
+nodes = (
+(482,243,l),
+(482,328,l),
+(122,328,l),
+(122,243,l)
+);
+},
+{
+ref = T.sc;
+}
+);
+width = 603;
+}
+);
+metricLeft = T.sc;
+metricRight = T.sc;
+}

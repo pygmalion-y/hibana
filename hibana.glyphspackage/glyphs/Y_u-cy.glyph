@@ -1,0 +1,90 @@
+{
+glyphname = "Yu-cy";
+kernLeft = B;
+kernRight = D;
+layers = (
+{
+anchors = (
+{
+name = top;
+pos = (495,752);
+}
+);
+hints = (
+{
+horizontal = 1;
+origin = (0,11);
+target = (2,11);
+type = Stem;
+},
+{
+horizontal = 1;
+origin = (2,5);
+target = (0,5);
+type = Stem;
+},
+{
+origin = (0,8);
+target = (2,2);
+type = Stem;
+},
+{
+origin = (2,8);
+target = (0,2);
+type = Stem;
+}
+);
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+closed = 1;
+nodes = (
+(853,-14,o),
+(940,164,o),
+(940,379,cs),
+(940,594,o),
+(853,772,o),
+(601,772,cs),
+(349,772,o),
+(262,594,o),
+(262,379,cs),
+(262,164,o),
+(349,-14,o),
+(601,-14,cs)
+);
+},
+{
+closed = 1;
+nodes = (
+(306,341,l),
+(306,431,l),
+(102,431,l),
+(102,341,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(417,76,o),
+(358,197,o),
+(358,379,cs),
+(358,560,o),
+(417,683,o),
+(601,683,cs),
+(786,683,o),
+(844,560,o),
+(844,379,cs),
+(844,207,o),
+(786,76,o),
+(601,76,cs)
+);
+},
+{
+ref = I;
+}
+);
+width = 990;
+}
+);
+unicode = 1070;
+}

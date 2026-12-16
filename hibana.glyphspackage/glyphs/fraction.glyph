@@ -1,0 +1,21 @@
+{
+glyphname = fraction;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+closed = 1;
+nodes = (
+(-82,0,l),
+(476,763,l),
+(378,763,l),
+(-180,0,l)
+);
+}
+);
+width = 296;
+}
+);
+unicode = 8260;
+}

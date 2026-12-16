@@ -1,0 +1,23 @@
+{
+glyphname = "ie-cy";
+kernLeft = c;
+kernRight = e;
+layers = (
+{
+anchors = (
+{
+name = top;
+pos = (306,504);
+}
+);
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+ref = e;
+}
+);
+width = 611;
+}
+);
+unicode = 1077;
+}

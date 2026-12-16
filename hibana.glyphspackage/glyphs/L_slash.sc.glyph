@@ -1,0 +1,26 @@
+{
+glyphname = Lslash.sc;
+kernLeft = H.sc;
+kernRight = L.sc;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+closed = 1;
+nodes = (
+(80,217,l),
+(380,345,l),
+(380,436,l),
+(80,308,l)
+);
+},
+{
+pos = (30,0);
+ref = L.sc;
+}
+);
+width = 610;
+}
+);
+}

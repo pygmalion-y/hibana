@@ -1,0 +1,23 @@
+{
+glyphname = Omegatonos;
+kernLeft = Omegatonos;
+kernRight = Omega;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+pos = (20,0);
+ref = Omega;
+},
+{
+pos = (-131,0);
+ref = tonos.case;
+}
+);
+width = 937;
+}
+);
+metricLeft = "=+20";
+unicode = 911;
+}

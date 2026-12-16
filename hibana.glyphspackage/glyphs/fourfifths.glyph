@@ -1,0 +1,26 @@
+{
+glyphname = fourfifths;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+ref = four.numr;
+},
+{
+pos = (375,0);
+ref = fraction;
+},
+{
+alignment = -1;
+pos = (656,0);
+ref = five.dnom;
+}
+);
+width = 1024;
+}
+);
+metricLeft = four.numr;
+metricRight = four.numr;
+unicode = 8536;
+}

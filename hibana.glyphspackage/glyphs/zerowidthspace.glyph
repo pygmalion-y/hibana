@@ -1,0 +1,10 @@
+{
+glyphname = zerowidthspace;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+width = 0;
+}
+);
+unicode = 8203;
+}

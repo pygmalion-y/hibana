@@ -1,0 +1,21 @@
+{
+glyphname = ograve;
+kernLeft = c;
+kernRight = b;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+ref = o;
+},
+{
+pos = (5,0);
+ref = gravecomb;
+}
+);
+width = 627;
+}
+);
+unicode = 242;
+}

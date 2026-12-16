@@ -1,0 +1,59 @@
+{
+glyphname = khook;
+kernLeft = b;
+kernRight = k;
+layers = (
+{
+anchors = (
+{
+name = bottom;
+pos = (285,0);
+},
+{
+name = top;
+pos = (285,782);
+}
+);
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+closed = 1;
+nodes = (
+(526,504,l),
+(404,504,l),
+(125,265,l),
+(125,153,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(169,0,l),
+(169,564,l),
+(169,654,o),
+(197,712,o),
+(368,652,c),
+(405,739,l),
+(261,806,o),
+(78,776,o),
+(78,604,c),
+(78,0,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(541,0,l),
+(249,339,l),
+(184,287,l),
+(435,0,l)
+);
+}
+);
+width = 570;
+}
+);
+metricLeft = k;
+metricRight = k;
+unicode = 409;
+}

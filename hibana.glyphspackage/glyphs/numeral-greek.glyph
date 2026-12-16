@@ -1,0 +1,21 @@
+{
+glyphname = "numeral-greek";
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+closed = 1;
+nodes = (
+(119,462,l),
+(197,772,l),
+(91,772,l),
+(51,462,l)
+);
+}
+);
+width = 232;
+}
+);
+unicode = 884;
+}

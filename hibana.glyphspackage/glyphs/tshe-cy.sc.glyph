@@ -1,0 +1,24 @@
+{
+glyphname = "tshe-cy.sc";
+kernLeft = T.sc;
+kernRight = "Tshe-cy.sc";
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+ref = T.sc;
+},
+{
+alignment = -1;
+angle = 180;
+pos = (800,575);
+ref = "Che-cy.sc";
+}
+);
+width = 778;
+}
+);
+metricLeft = T.sc;
+metricRight = n;
+}

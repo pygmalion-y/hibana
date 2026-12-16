@@ -1,0 +1,23 @@
+{
+glyphname = endash;
+kernLeft = hyphen;
+kernRight = hyphen;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+closed = 1;
+nodes = (
+(544,260,l),
+(544,345,l),
+(0,345,l),
+(0,260,l)
+);
+}
+);
+width = 544;
+}
+);
+unicode = 8211;
+}

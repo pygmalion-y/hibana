@@ -1,0 +1,21 @@
+{
+glyphname = tdotbelow;
+kernLeft = t;
+kernRight = t;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+ref = t;
+},
+{
+pos = (-52,6);
+ref = dotbelowcomb;
+}
+);
+width = 407;
+}
+);
+unicode = 7789;
+}

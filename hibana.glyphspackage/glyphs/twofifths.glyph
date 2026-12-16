@@ -1,0 +1,26 @@
+{
+glyphname = twofifths;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+ref = two.numr;
+},
+{
+pos = (378,0);
+ref = fraction;
+},
+{
+alignment = -1;
+pos = (654,0);
+ref = five.dnom;
+}
+);
+width = 1021;
+}
+);
+metricLeft = two.numr;
+metricRight = two.numr;
+unicode = 8534;
+}

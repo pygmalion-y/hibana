@@ -1,0 +1,20 @@
+{
+glyphname = adieresis.sc;
+kernLeft = A.sc;
+kernRight = A.sc;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+ref = A.sc;
+},
+{
+pos = (15,71);
+ref = dieresiscomb;
+}
+);
+width = 632;
+}
+);
+}

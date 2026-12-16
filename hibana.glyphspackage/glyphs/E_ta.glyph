@@ -1,0 +1,23 @@
+{
+glyphname = Eta;
+kernLeft = B;
+kernRight = H;
+layers = (
+{
+anchors = (
+{
+name = topleft;
+pos = (20,752);
+}
+);
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+ref = H;
+}
+);
+width = 742;
+}
+);
+unicode = 919;
+}

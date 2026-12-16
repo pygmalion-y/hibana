@@ -1,0 +1,24 @@
+{
+glyphname = one.tf;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+closed = 1;
+nodes = (
+(610,0,l),
+(610,89,l),
+(152,89,l),
+(152,0,l)
+);
+},
+{
+pos = (150,0);
+ref = one;
+}
+);
+width = 700;
+}
+);
+}

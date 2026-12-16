@@ -1,0 +1,31 @@
+{
+glyphname = Eng.sc;
+kernLeft = H.sc;
+kernRight = H.sc;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+closed = 1;
+nodes = (
+(537,20,l),
+(537,-139,o),
+(502,-159,o),
+(360,-150,c),
+(356,-248,l),
+(560,-248,o),
+(631,-237,o),
+(631,0,c)
+);
+},
+{
+ref = N.sc;
+}
+);
+width = 726;
+}
+);
+metricLeft = N.sc;
+metricRight = H.sc;
+}

@@ -1,0 +1,21 @@
+{
+glyphname = aeacute;
+kernLeft = a;
+kernRight = e;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+ref = ae;
+},
+{
+pos = (167,0);
+ref = acutecomb;
+}
+);
+width = 954;
+}
+);
+unicode = 509;
+}

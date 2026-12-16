@@ -1,0 +1,27 @@
+{
+glyphname = seveneighths;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+alignment = -1;
+ref = seven.numr;
+},
+{
+pos = (224,0);
+ref = fraction;
+},
+{
+alignment = -1;
+pos = (470,0);
+ref = eight.dnom;
+}
+);
+width = 830;
+}
+);
+metricLeft = seven.numr;
+metricRight = seven.numr;
+unicode = 8542;
+}

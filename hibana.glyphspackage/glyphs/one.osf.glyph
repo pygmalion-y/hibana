@@ -1,0 +1,29 @@
+{
+glyphname = one.osf;
+kernLeft = one.osf;
+kernRight = one.osf;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+closed = 1;
+nodes = (
+(273,0,l),
+(273,575,l),
+(179,575,l),
+(129,538,o),
+(76,505,o),
+(26,487,c),
+(26,384,l),
+(78,400,o),
+(138,435,o),
+(179,488,c),
+(179,0,l)
+);
+}
+);
+width = 351;
+}
+);
+}

@@ -1,0 +1,17 @@
+{
+glyphname = Phi;
+kernLeft = Phi;
+kernRight = Phi;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+ref = "Ef-cy.loclBGR";
+}
+);
+width = 828;
+}
+);
+unicode = 934;
+}

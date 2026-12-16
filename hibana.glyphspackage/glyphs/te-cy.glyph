@@ -1,0 +1,33 @@
+{
+glyphname = "te-cy";
+kernLeft = tecyrillic;
+kernRight = tecyrillic;
+layers = (
+{
+anchors = (
+{
+name = bottomright;
+pos = (482,0);
+}
+);
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+closed = 1;
+nodes = (
+(211,424,l),
+(211,0,l),
+(302,0,l),
+(302,424,l),
+(471,424,l),
+(471,504,l),
+(41,504,l),
+(41,424,l)
+);
+}
+);
+width = 512;
+}
+);
+unicode = 1090;
+}

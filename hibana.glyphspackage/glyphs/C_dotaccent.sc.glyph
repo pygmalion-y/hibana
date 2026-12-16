@@ -1,0 +1,20 @@
+{
+glyphname = Cdotaccent.sc;
+kernLeft = O.sc;
+kernRight = C.sc;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+ref = C.sc;
+},
+{
+pos = (59,85);
+ref = dotaccentcomb;
+}
+);
+width = 623;
+}
+);
+}

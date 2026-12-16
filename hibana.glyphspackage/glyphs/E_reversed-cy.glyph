@@ -1,0 +1,28 @@
+{
+glyphname = "Ereversed-cy";
+kernLeft = Ereversedcyrillic;
+kernRight = D;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+closed = 1;
+nodes = (
+(559,341,l),
+(559,431,l),
+(230,431,l),
+(230,341,l)
+);
+},
+{
+pos = (706,0);
+ref = C;
+scale = (-1,1);
+}
+);
+width = 706;
+}
+);
+unicode = 1069;
+}

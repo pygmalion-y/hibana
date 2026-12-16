@@ -1,0 +1,50 @@
+{
+glyphname = "tse-cy";
+kernLeft = m;
+kernRight = decyrillic;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+closed = 1;
+nodes = (
+(463,0,l),
+(554,0,l),
+(554,504,l),
+(463,504,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(78,0,l),
+(169,0,l),
+(169,504,l),
+(78,504,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(78,0,l),
+(620,0,l),
+(620,80,l),
+(78,80,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(620,-130,l),
+(620,0,l),
+(537,0,l),
+(537,-130,l)
+);
+}
+);
+width = 672;
+}
+);
+unicode = 1094;
+}

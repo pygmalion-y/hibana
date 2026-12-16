@@ -1,0 +1,48 @@
+{
+glyphname = "Pe-cy.sc";
+kernLeft = H.sc;
+kernRight = H.sc;
+layers = (
+{
+anchors = (
+{
+name = bottomright;
+pos = (676,0);
+}
+);
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+closed = 1;
+nodes = (
+(573,0,l),
+(573,575,l),
+(479,575,l),
+(479,0,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(189,0,l),
+(189,575,l),
+(95,575,l),
+(95,0,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(551,485,l),
+(551,575,l),
+(117,575,l),
+(117,485,l)
+);
+}
+);
+width = 668;
+}
+);
+metricLeft = H.sc;
+metricRight = H.sc;
+}

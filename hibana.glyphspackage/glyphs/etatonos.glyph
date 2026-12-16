@@ -1,0 +1,21 @@
+{
+glyphname = etatonos;
+kernLeft = eta;
+kernRight = eng;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+ref = eta;
+},
+{
+pos = (27,0);
+ref = tonos;
+}
+);
+width = 651;
+}
+);
+unicode = 942;
+}

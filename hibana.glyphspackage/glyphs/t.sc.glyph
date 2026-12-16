@@ -1,0 +1,40 @@
+{
+glyphname = t.sc;
+kernLeft = T.sc;
+kernRight = T.sc;
+layers = (
+{
+anchors = (
+{
+name = bottom;
+pos = (302,0);
+},
+{
+name = center;
+pos = (302,288);
+},
+{
+name = top;
+pos = (302,575);
+}
+);
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+closed = 1;
+nodes = (
+(255,485,l),
+(255,0,l),
+(349,0,l),
+(349,485,l),
+(539,485,l),
+(539,575,l),
+(65,575,l),
+(65,485,l)
+);
+}
+);
+width = 603;
+}
+);
+}

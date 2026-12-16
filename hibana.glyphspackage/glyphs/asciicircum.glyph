@@ -1,0 +1,26 @@
+{
+glyphname = asciicircum;
+kernLeft = asciicircum;
+kernRight = asciicircum;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+closed = 1;
+nodes = (
+(122,401,l),
+(280,688,l),
+(438,401,l),
+(530,401,l),
+(318,762,l),
+(242,762,l),
+(30,401,l)
+);
+}
+);
+width = 560;
+}
+);
+unicode = 94;
+}

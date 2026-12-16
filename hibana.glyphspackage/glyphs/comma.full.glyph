@@ -1,0 +1,16 @@
+{
+glyphname = comma.full;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+pos = (20,0);
+ref = comma;
+}
+);
+width = 1000;
+}
+);
+unicode = 65292;
+}

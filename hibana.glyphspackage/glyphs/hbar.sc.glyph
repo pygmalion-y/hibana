@@ -1,0 +1,26 @@
+{
+glyphname = hbar.sc;
+kernLeft = H.sc;
+kernRight = H.sc;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+closed = 1;
+nodes = (
+(78,421,l),
+(685,421,l),
+(685,507,l),
+(78,507,l)
+);
+},
+{
+pos = (40,0);
+ref = H.sc;
+}
+);
+width = 763;
+}
+);
+}

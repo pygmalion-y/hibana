@@ -1,0 +1,20 @@
+{
+glyphname = "kje-cy.sc";
+kernLeft = H.sc;
+kernRight = K.sc;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+ref = "Ka-cy.sc";
+},
+{
+pos = (-26,71);
+ref = acutecomb;
+}
+);
+width = 635;
+}
+);
+}

@@ -1,0 +1,20 @@
+{
+glyphname = Gcaron.ss02;
+kernLeft = C;
+kernRight = G;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+ref = G.ss02;
+},
+{
+pos = (102,248);
+ref = caroncomb;
+}
+);
+width = 797;
+}
+);
+}

@@ -1,0 +1,21 @@
+{
+glyphname = emacron;
+kernLeft = c;
+kernRight = e;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+ref = e;
+},
+{
+pos = (11,0);
+ref = macroncomb;
+}
+);
+width = 611;
+}
+);
+unicode = 275;
+}

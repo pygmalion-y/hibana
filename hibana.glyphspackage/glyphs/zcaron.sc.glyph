@@ -1,0 +1,20 @@
+{
+glyphname = zcaron.sc;
+kernLeft = Z.sc;
+kernRight = Z.sc;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+ref = Z.sc;
+},
+{
+pos = (9,71);
+ref = caroncomb;
+}
+);
+width = 611;
+}
+);
+}

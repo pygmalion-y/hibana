@@ -1,0 +1,20 @@
+{
+glyphname = Tcedilla.sc;
+kernLeft = T.sc;
+kernRight = T.sc;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+ref = T.sc;
+},
+{
+pos = (-33,0);
+ref = cedillacomb;
+}
+);
+width = 603;
+}
+);
+}

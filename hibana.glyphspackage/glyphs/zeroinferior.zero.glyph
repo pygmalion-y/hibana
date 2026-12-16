@@ -1,0 +1,15 @@
+{
+glyphname = zeroinferior.zero;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+pos = (0,-136);
+ref = zero.dnom.zero;
+}
+);
+width = 460;
+}
+);
+}

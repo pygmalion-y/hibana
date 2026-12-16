@@ -1,0 +1,26 @@
+{
+glyphname = "ii-cy.loclBGR";
+kernLeft = u;
+kernRight = u;
+layers = (
+{
+anchors = (
+{
+name = bottomright;
+pos = (614,0);
+},
+{
+name = top;
+pos = (317,504);
+}
+);
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+ref = u;
+}
+);
+width = 636;
+}
+);
+}

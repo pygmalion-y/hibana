@@ -1,0 +1,31 @@
+{
+glyphname = gravecomb;
+layers = (
+{
+anchors = (
+{
+name = _top;
+pos = (309.5,504);
+},
+{
+name = top;
+pos = (310,714);
+}
+);
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+closed = 1;
+nodes = (
+(264,709,l),
+(153,709,l),
+(253,571,l),
+(347,571,l)
+);
+}
+);
+width = 600;
+}
+);
+unicode = 768;
+}

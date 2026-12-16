@@ -1,0 +1,21 @@
+{
+glyphname = Ecedilla;
+kernLeft = B;
+kernRight = E;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+ref = E;
+},
+{
+pos = (-22,0);
+ref = cedillacomb;
+}
+);
+width = 625;
+}
+);
+unicode = 552;
+}

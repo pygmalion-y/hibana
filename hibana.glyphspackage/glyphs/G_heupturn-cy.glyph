@@ -1,0 +1,36 @@
+{
+glyphname = "Gheupturn-cy";
+kernLeft = B;
+kernRight = Gecyrillic;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+closed = 1;
+nodes = (
+(172,0,l),
+(172,662,l),
+(543,662,l),
+(543,752,l),
+(78,752,l),
+(78,0,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(543,752,l),
+(543,882,l),
+(458,882,l),
+(458,752,l)
+);
+}
+);
+width = 583;
+}
+);
+metricLeft = "Ge-cy";
+metricRight = "Ge-cy";
+unicode = 1168;
+}

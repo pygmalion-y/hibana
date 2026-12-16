@@ -1,0 +1,17 @@
+{
+glyphname = braceright;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+pos = (400,0);
+ref = braceleft;
+scale = (-1,1);
+}
+);
+width = 400;
+}
+);
+unicode = 125;
+}

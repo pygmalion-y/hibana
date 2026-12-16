@@ -1,0 +1,58 @@
+{
+glyphname = oslash.sc;
+kernLeft = O.sc;
+kernRight = O.sc;
+layers = (
+{
+anchors = (
+{
+name = bottom;
+pos = (412,0);
+},
+{
+name = top;
+pos = (412,575);
+}
+);
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(337,159,o),
+(536,395,o),
+(736,629,c),
+(669,682,l),
+(473,444,o),
+(276,208,o),
+(76,-26,c),
+(141,-79,l)
+);
+}
+);
+};
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+closed = 1;
+nodes = (
+(376,221,o),
+(441,299,o),
+(635,529,c),
+(568,582,l),
+(377,350,o),
+(314,274,o),
+(112,34,c),
+(177,-19,l)
+);
+},
+{
+ref = O.sc;
+}
+);
+width = 732;
+}
+);
+metricLeft = O.sc;
+metricRight = O.sc;
+}

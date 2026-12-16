@@ -1,0 +1,51 @@
+{
+glyphname = "Sha-cy.sc";
+kernLeft = H.sc;
+kernRight = H.sc;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+closed = 1;
+nodes = (
+(701,0,l),
+(795,0,l),
+(795,575,l),
+(701,575,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(95,0,l),
+(189,0,l),
+(189,575,l),
+(95,575,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(117,0,l),
+(773,0,l),
+(773,90,l),
+(117,90,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(398,0,l),
+(492,0,l),
+(492,575,l),
+(398,575,l)
+);
+}
+);
+width = 890;
+}
+);
+metricLeft = H.sc;
+metricRight = H.sc;
+}

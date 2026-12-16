@@ -1,0 +1,21 @@
+{
+glyphname = upsilondieresistonos;
+kernLeft = u;
+kernRight = upsilon;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+ref = upsilon;
+},
+{
+pos = (-9,0);
+ref = dieresistonos;
+}
+);
+width = 623;
+}
+);
+unicode = 944;
+}

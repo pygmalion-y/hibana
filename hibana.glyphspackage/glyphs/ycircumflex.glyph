@@ -1,0 +1,21 @@
+{
+glyphname = ycircumflex;
+kernLeft = y;
+kernRight = v;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+ref = y;
+},
+{
+pos = (-6,0);
+ref = circumflexcomb;
+}
+);
+width = 591;
+}
+);
+unicode = 375;
+}

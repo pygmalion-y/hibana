@@ -1,0 +1,22 @@
+{
+glyphname = Iotatonos.sc;
+kernLeft = H.sc;
+kernRight = H.sc;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+alignment = -1;
+pos = (140,0);
+ref = Iota.sc;
+},
+{
+pos = (-61,-177);
+ref = tonos.case;
+}
+);
+width = 430;
+}
+);
+}

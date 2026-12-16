@@ -1,0 +1,18 @@
+{
+glyphname = seven.tosf;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+alignment = -1;
+pos = (90,0);
+ref = seven.osf;
+}
+);
+width = 700;
+}
+);
+metricLeft = seven.tf;
+metricRight = seven.tf;
+}

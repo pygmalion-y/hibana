@@ -1,0 +1,78 @@
+{
+glyphname = omicron;
+kernLeft = c;
+kernRight = b;
+layers = (
+{
+anchors = (
+{
+name = top;
+pos = (319,504);
+}
+);
+hints = (
+{
+horizontal = 1;
+origin = (1,11);
+target = (0,11);
+type = Stem;
+},
+{
+horizontal = 1;
+origin = (0,5);
+target = (1,5);
+type = Stem;
+},
+{
+origin = (0,8);
+target = (1,2);
+type = Stem;
+},
+{
+origin = (1,8);
+target = (0,2);
+type = Stem;
+}
+);
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+closed = 1;
+nodes = (
+(520,-14,o),
+(596,135,o),
+(596,255,cs),
+(596,375,o),
+(520,524,o),
+(318,524,cs),
+(117,524,o),
+(41,375,o),
+(41,255,cs),
+(41,135,o),
+(117,-14,o),
+(318,-14,cs)
+);
+},
+{
+closed = 1;
+nodes = (
+(209,76,o),
+(136,142,o),
+(136,255,cs),
+(136,368,o),
+(207,434,o),
+(318,434,cs),
+(429,434,o),
+(501,368,o),
+(501,255,cs),
+(501,142,o),
+(427,76,o),
+(318,76,cs)
+);
+}
+);
+width = 637;
+}
+);
+unicode = 959;
+}

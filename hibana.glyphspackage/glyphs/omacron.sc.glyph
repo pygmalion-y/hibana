@@ -1,0 +1,20 @@
+{
+glyphname = omacron.sc;
+kernLeft = O.sc;
+kernRight = O.sc;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+ref = O.sc;
+},
+{
+pos = (70,71);
+ref = macroncomb;
+}
+);
+width = 732;
+}
+);
+}

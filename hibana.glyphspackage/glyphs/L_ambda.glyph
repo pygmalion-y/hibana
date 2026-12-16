@@ -1,0 +1,17 @@
+{
+glyphname = Lambda;
+kernLeft = A;
+kernRight = A;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+ref = "El-cy.loclBGR";
+}
+);
+width = 692;
+}
+);
+unicode = 923;
+}

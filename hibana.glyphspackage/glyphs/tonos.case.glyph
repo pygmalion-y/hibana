@@ -1,0 +1,26 @@
+{
+glyphname = tonos.case;
+layers = (
+{
+anchors = (
+{
+name = _topleft;
+pos = (291,752);
+}
+);
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+closed = 1;
+nodes = (
+(213,614,l),
+(271,752,l),
+(181,752,l),
+(136,614,l)
+);
+}
+);
+width = 600;
+}
+);
+}

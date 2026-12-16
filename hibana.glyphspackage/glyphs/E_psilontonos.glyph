@@ -1,0 +1,21 @@
+{
+glyphname = Epsilontonos;
+kernLeft = Etatonos;
+kernRight = E;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+ref = Epsilon;
+},
+{
+pos = (-271,0);
+ref = tonos.case;
+}
+);
+width = 625;
+}
+);
+unicode = 904;
+}

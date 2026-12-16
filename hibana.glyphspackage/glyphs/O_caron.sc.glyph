@@ -1,0 +1,20 @@
+{
+glyphname = Ocaron.sc;
+kernLeft = O.sc;
+kernRight = O.sc;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+ref = O.sc;
+},
+{
+pos = (68,71);
+ref = caroncomb;
+}
+);
+width = 732;
+}
+);
+}

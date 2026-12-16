@@ -1,0 +1,50 @@
+{
+glyphname = Z;
+kernLeft = Z;
+kernRight = Z;
+layers = (
+{
+anchors = (
+{
+name = bottom;
+pos = (376,0);
+},
+{
+name = center;
+pos = (376,376);
+},
+{
+name = top;
+pos = (376,752);
+}
+);
+annotations = (
+{
+pos = (94.985,-204.73);
+text = "MAKE CURVE";
+type = Text;
+}
+);
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+closed = 1;
+nodes = (
+(688,0,l),
+(688,90,l),
+(197,90,l),
+(688,663,l),
+(688,752,l),
+(63,752,l),
+(63,663,l),
+(555,663,l),
+(63,90,l),
+(63,0,l)
+);
+}
+);
+width = 751;
+}
+);
+unicode = 90;
+}
