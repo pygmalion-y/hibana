@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Omegatonos.sc" format="2">
+  <advance width="842"/>
+  <outline>
+    <component base="Omega.sc" xOffset="85" identifier="DE75CF1D"/>
+    <component base="tonos.case" xOffset="-76" yOffset="-177"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2026-12-16 16:12:58 +0000</string>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>DE75CF1D</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

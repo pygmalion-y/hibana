@@ -1,0 +1,21 @@
+{
+glyphname = Rcaron;
+kernLeft = B;
+kernRight = R;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+ref = R;
+},
+{
+pos = (32,0);
+ref = caroncomb.case;
+}
+);
+width = 660;
+}
+);
+unicode = 344;
+}

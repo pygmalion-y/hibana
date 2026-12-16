@@ -1,0 +1,21 @@
+{
+glyphname = Tcaron;
+kernLeft = T;
+kernRight = T;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+ref = T;
+},
+{
+pos = (28,0);
+ref = caroncomb.case;
+}
+);
+width = 649;
+}
+);
+unicode = 356;
+}

@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ringcomb" format="2">
+  <advance width="600"/>
+  <unicode hex="030A"/>
+  <anchor x="282.5" y="504" name="_top"/>
+  <anchor x="282.5" y="721" name="top"/>
+  <outline>
+    <contour>
+      <point x="283" y="607" type="curve" smooth="yes"/>
+      <point x="330" y="607"/>
+      <point x="367" y="644"/>
+      <point x="367" y="691" type="curve" smooth="yes"/>
+      <point x="367" y="739"/>
+      <point x="330" y="776"/>
+      <point x="283" y="776" type="curve" smooth="yes"/>
+      <point x="237" y="776"/>
+      <point x="198" y="739"/>
+      <point x="198" y="691" type="curve" smooth="yes"/>
+      <point x="198" y="644"/>
+      <point x="237" y="607"/>
+    </contour>
+    <contour>
+      <point x="283" y="651" type="curve" smooth="yes"/>
+      <point x="260" y="651"/>
+      <point x="242" y="669"/>
+      <point x="242" y="692" type="curve" smooth="yes"/>
+      <point x="242" y="714"/>
+      <point x="260" y="732"/>
+      <point x="283" y="732" type="curve" smooth="yes"/>
+      <point x="305" y="732"/>
+      <point x="323" y="714"/>
+      <point x="323" y="692" type="curve" smooth="yes"/>
+      <point x="323" y="669"/>
+      <point x="305" y="651"/>
+    </contour>
+  </outline>
+</glyph>

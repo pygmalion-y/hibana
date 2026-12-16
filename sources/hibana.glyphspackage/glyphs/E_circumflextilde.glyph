@@ -1,0 +1,25 @@
+{
+glyphname = Ecircumflextilde;
+kernLeft = B;
+kernRight = E;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+ref = E;
+},
+{
+pos = (16,0);
+ref = circumflexcomb.case;
+},
+{
+pos = (12,210);
+ref = tildecomb.case;
+}
+);
+width = 625;
+}
+);
+unicode = 7876;
+}

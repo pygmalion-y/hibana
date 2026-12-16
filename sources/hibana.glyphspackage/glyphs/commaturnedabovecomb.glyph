@@ -1,0 +1,31 @@
+{
+glyphname = commaturnedabovecomb;
+layers = (
+{
+anchors = (
+{
+name = _top;
+pos = (356,504);
+},
+{
+name = top;
+pos = (356,752);
+}
+);
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+closed = 1;
+nodes = (
+(361,807,l),
+(283,617,l),
+(389,617,l),
+(429,807,l)
+);
+}
+);
+width = 600;
+}
+);
+unicode = 786;
+}

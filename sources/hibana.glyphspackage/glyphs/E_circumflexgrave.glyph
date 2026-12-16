@@ -1,0 +1,25 @@
+{
+glyphname = Ecircumflexgrave;
+kernLeft = B;
+kernRight = E;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+ref = E;
+},
+{
+pos = (16,0);
+ref = circumflexcomb.case;
+},
+{
+pos = (4,210);
+ref = gravecomb.case;
+}
+);
+width = 625;
+}
+);
+unicode = 7872;
+}

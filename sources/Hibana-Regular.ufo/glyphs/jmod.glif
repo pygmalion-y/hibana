@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="jmod" format="2">
+  <advance width="126"/>
+  <unicode hex="02B2"/>
+  <outline>
+    <component base="j" xScale="0.5" yScale="0.5" xOffset="16" yOffset="516" identifier="89C4E5BE"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2026-12-16 16:12:58 +0000</string>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>89C4E5BE</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

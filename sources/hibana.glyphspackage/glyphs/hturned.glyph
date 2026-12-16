@@ -1,0 +1,24 @@
+{
+glyphname = hturned;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+closed = 1;
+nodes = (
+(558,-278,l),
+(558,27,l),
+(465,27,l),
+(465,-278,l)
+);
+},
+{
+ref = u;
+}
+);
+width = 636;
+}
+);
+unicode = 613;
+}

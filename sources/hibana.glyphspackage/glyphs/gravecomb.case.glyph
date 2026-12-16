@@ -1,0 +1,30 @@
+{
+glyphname = gravecomb.case;
+layers = (
+{
+anchors = (
+{
+name = _top;
+pos = (309.5,752);
+},
+{
+name = top;
+pos = (310,962);
+}
+);
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+closed = 1;
+nodes = (
+(264,957,l),
+(153,957,l),
+(253,819,l),
+(347,819,l)
+);
+}
+);
+width = 600;
+}
+);
+}

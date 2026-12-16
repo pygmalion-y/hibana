@@ -1,0 +1,18 @@
+# Google Fonts build configuration for gftools builder
+# Run: gftools builder sources/config.yaml
+sources:
+  - hibana.glyphspackage
+
+familyName: Hibana
+outputDir: ../fonts
+
+buildVariable: false
+buildStatic: true
+buildOTF: false
+buildTTF: true
+buildWebfont: true
+
+autohintTTF: true
+flattenComponents: true
+decomposeTransformedComponents: true
+cleanUp: true

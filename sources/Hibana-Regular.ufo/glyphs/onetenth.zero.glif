@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="onetenth.zero" format="2">
+  <advance width="1203"/>
+  <outline>
+    <component base="one.numr"/>
+    <component base="fraction" xOffset="227"/>
+    <component base="one.dnom" xOffset="503" identifier="6B9E7B58"/>
+    <component base="zero.dnom.zero" xOffset="740" identifier="52600445"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2026-12-16 16:12:58 +0000</string>
+      <key>com.schriftgestaltung.Glyphs.leftMetricsKey</key>
+      <string>one.numr</string>
+      <key>com.schriftgestaltung.Glyphs.rightMetricsKey</key>
+      <string>one.numr</string>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>52600445</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+        <key>6B9E7B58</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

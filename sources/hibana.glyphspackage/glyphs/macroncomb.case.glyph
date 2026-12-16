@@ -1,0 +1,30 @@
+{
+glyphname = macroncomb.case;
+layers = (
+{
+anchors = (
+{
+name = _top;
+pos = (295,752);
+},
+{
+name = top;
+pos = (295,929);
+}
+);
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+closed = 1;
+nodes = (
+(440,844,l),
+(440,916,l),
+(150,916,l),
+(150,844,l)
+);
+}
+);
+width = 600;
+}
+);
+}

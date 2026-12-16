@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ordmasculine" format="2">
+  <advance width="304"/>
+  <unicode hex="00BA"/>
+  <outline>
+    <component base="o" xScale="0.5" yScale="0.5" xOffset="-5" yOffset="524" identifier="26B7F300"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2026-12-16 16:12:58 +0000</string>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>26B7F300</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

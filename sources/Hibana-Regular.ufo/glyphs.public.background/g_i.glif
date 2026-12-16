@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="g_i" format="2">
+  <advance width="832"/>
+  <outline>
+    <contour>
+      <point x="479" y="404" type="line"/>
+      <point x="505" y="424"/>
+      <point x="529" y="439"/>
+      <point x="571" y="462" type="curve"/>
+      <point x="558" y="484"/>
+      <point x="547" y="501"/>
+      <point x="529" y="525" type="curve"/>
+      <point x="484" y="499"/>
+      <point x="448" y="467"/>
+      <point x="416" y="426" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

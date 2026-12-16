@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="six.tosf" format="2">
+  <advance width="700"/>
+  <outline>
+    <component base="six.osf" xOffset="37" identifier="C22C43DF"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2026-12-16 16:12:58 +0000</string>
+      <key>com.schriftgestaltung.Glyphs.leftMetricsKey</key>
+      <string>six.tf</string>
+      <key>com.schriftgestaltung.Glyphs.rightMetricsKey</key>
+      <string>six.tf</string>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>C22C43DF</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

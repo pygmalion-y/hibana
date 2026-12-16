@@ -1,0 +1,30 @@
+{
+glyphname = acutecomb.case;
+layers = (
+{
+anchors = (
+{
+name = _top;
+pos = (310,752);
+},
+{
+name = top;
+pos = (310,929);
+}
+);
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+closed = 1;
+nodes = (
+(373,808,l),
+(482,924,l),
+(368,924,l),
+(275,808,l)
+);
+}
+);
+width = 600;
+}
+);
+}

@@ -8,11 +8,11 @@
   <strong>English</strong> · <a href="./README.zh-CN.md">简体中文</a>
 </p>
 
-> “If our voice were loud enough to threaten the fireworks, there might still be a chance to make a difference—but in truth, our voice is so faint that only those who listen closely can hear it.”
+> “If our voices were loud enough to threaten the fireworks, perhaps we could change something, but in reality our voices are pitifully small; only those who truly want to listen can hear them.”
 
-*hibana* (火花), literally “spark”, is an abrupt and grandiose premeditation. At the end of January 2012, I was staring out over Victoria Harbour from a window beside Nathan Road. The crowd below surged forward, evaporating the damp chill in the drizzle. Fireworks kept blooming, and everyone seemed caught in an infectious ecstasy. I have a habit of moving myself to emotion. I am drawn to old things in dim light, the sky turning from violet to indigo at dusk, the rust beneath an old house's drainpipe, the rehearsed unpredictability of cool, wet weather, and the sudden current that runs through you unannounced. When the final firework rose, the crowd gave its breath to that climbing point of light. I am obsessed with that silence—it satisfies an eager, almost certain, yet unrealistic expectation. When it burst, everyone was illuminated in a single brilliant instant, finding their own reflection in the spark.
+*hibana* (火花), literally “spark”, is an abrupt and grandiose premeditation. At the end of January 2012, I was staring out over Victoria Harbour from a window beside Nathan Road. The crowd below surged forward, evaporating the damp chill in the drizzle. Fireworks kept blooming, and everyone seemed caught in an infectious ecstasy. I have a habit of moving myself to emotion. I am drawn to old things in dim light, the sky turning from violet to indigo at dusk, the rust beneath an old house's drainpipe, the rehearsed unpredictability of cool, wet weather, and the sudden current that runs through you unannounced. When the final firework rose, the crowd held its breath for that rising ball of fire. I am obsessed with that silence—it satisfies an eager, almost certain, yet unrealistic expectation. When it burst, everyone was illuminated in a single brilliant instant, finding their own reflection in the spark.
 
-*hibana* is a proof of presence. Born of personal motives, it is both my externalization and my reflection. It is an open-source sans-serif typeface committed to supporting languages worldwide. First released in the spring of 2020 in a single weight (**450 SubMedium**, sitting between Regular and Medium), it features relatively wide proportions. Its name comes from Naoki Matayoshi's novella *Hibana*, winner of the 153rd Akutagawa Prize.
+*hibana* is a proof of presence. Designed from this selfish impulse, it is both my externalization and my reflection. It is an open-source sans-serif typeface committed to supporting languages worldwide. First released in the spring of 2020 in a single weight (**Regular**, optically tuned around a sub-medium weight between Regular and Medium), it features relatively wide proportions. Its name comes from Naoki Matayoshi's novella *Hibana*, winner of the 153rd Akutagawa Prize.
 
 ## How to Use
 
@@ -20,9 +20,9 @@ Download packaged builds from [Releases](https://github.com/pygmalion-y/hibana/r
 
 | Use case | Files | Notes |
 | :--- | :--- | :--- |
-| **Desktop** | [`Hibana-45SubMedium.otf`](./Hibana-45SubMedium.otf) | Install via Font Book (macOS) or Fonts (Windows / Linux) |
-| **Web** | [`Hibana-45SubMedium.woff2`](./Hibana-45SubMedium.woff2), [`Hibana-45SubMedium.woff`](./Hibana-45SubMedium.woff) | Self-hosted web fonts (`woff2` primary, `woff` fallback) |
-| **Source** | [`Hibana-45 SubMedium.ufo`](./Hibana-45%20SubMedium.ufo), [`hibana.glyphspackage`](./hibana.glyphspackage), [`hibana.glyphs`](./hibana.glyphs) | Open in Glyphs, RoboFont, or FontForge to build derivatives |
+| **Desktop** | [`fonts/ttf/Hibana-Regular.ttf`](./fonts/ttf/Hibana-Regular.ttf), [`fonts/otf/Hibana-Regular.otf`](./fonts/otf/Hibana-Regular.otf) | Install via Font Book (macOS) or Fonts (Windows / Linux); [`HibanaSC-Regular.ttf`](./fonts/ttf/HibanaSC-Regular.ttf) provides standalone Small Caps |
+| **Web** | [`fonts/webfonts/Hibana-Regular.woff2`](./fonts/webfonts/Hibana-Regular.woff2), [`fonts/webfonts/Hibana-Regular.woff`](./fonts/webfonts/Hibana-Regular.woff) | Self-hosted web fonts (`woff2` primary, `woff` fallback) |
+| **Source** | [`sources/hibana.glyphspackage`](./sources/hibana.glyphspackage), [`sources/Hibana-Regular.ufo`](./sources/Hibana-Regular.ufo), [`sources/config.yaml`](./sources/config.yaml) | Build reproducibly with `gftools builder sources/config.yaml` or open in Glyphs / RoboFont / FontForge |
 | **Specimen** | [`Specimen.pdf`](./Specimen.pdf) | Character set and layout preview |
 
 ### Web
@@ -31,24 +31,22 @@ Host the `.woff2` and `.woff` files on your server and declare the font face in 
 
 ```css
 @font-face {
-  font-family: 'Hibana 45 SubMedium';
-  src: url('Hibana-45SubMedium.woff2') format('woff2'),
-       url('Hibana-45SubMedium.woff') format('woff');
-  font-weight: 450;
+  font-family: 'Hibana';
+  src: url('Hibana-Regular.woff2') format('woff2'),
+       url('Hibana-Regular.woff') format('woff');
+  font-weight: 400;
   font-style: normal;
   font-display: swap;
 }
 
 body {
-  font-family: 'Hibana 45 SubMedium', sans-serif;
+  font-family: 'Hibana', sans-serif;
 }
 ```
 
-*Note: `450` matches the 45 SubMedium weight; if your setup only maps standard 100-step weights, `500` works as a fallback.*
-
 ## License
 
-*hibana* is released under the **[SIL Open Font License 1.1](./LICENSE.md)**. In short: use, modify, and share freely—just do not sell the font files by themselves.
+*hibana* is released under the **[SIL Open Font License 1.1](./OFL.txt)** (also in [`LICENSE.md`](./LICENSE.md)). In short: use, modify, and share freely—just do not sell the font files by themselves.
 
 ### Permitted
 

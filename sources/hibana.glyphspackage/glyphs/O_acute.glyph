@@ -1,0 +1,21 @@
+{
+glyphname = Oacute;
+kernLeft = C;
+kernRight = D;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+ref = O;
+},
+{
+pos = (90,0);
+ref = acutecomb.case;
+}
+);
+width = 800;
+}
+);
+unicode = 211;
+}

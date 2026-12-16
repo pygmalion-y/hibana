@@ -1,0 +1,21 @@
+{
+glyphname = Upsilondieresis;
+kernLeft = Y;
+kernRight = Y;
+layers = (
+{
+layerId = "438E98ED-2DA7-4574-8792-8200075D96E5";
+shapes = (
+{
+ref = Upsilon;
+},
+{
+pos = (23,0);
+ref = dieresiscomb.case;
+}
+);
+width = 648;
+}
+);
+unicode = 939;
+}
