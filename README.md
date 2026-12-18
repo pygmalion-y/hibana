@@ -14,6 +14,34 @@
 
 *hibana* is a proof of presence. Designed from this selfish impulse, it is both my externalization and my reflection. It is an open-source sans-serif typeface committed to supporting languages worldwide. First released in the spring of 2020 in a single weight (**Regular**, optically tuned around a sub-medium weight between Regular and Medium), it features relatively wide proportions. Its name comes from Naoki Matayoshi's novella *Hibana*, winner of the 153rd Akutagawa Prize.
 
+## Features
+
+Explore interactive previews of these highlights on the [Hibana typeface page](https://pygmalion.xyz/typefaces/hibana#typeface-section-highlights).
+
+- **Multilingual script coverage** — Broad support for **Latin Extended**, **Cyrillic**, and **Greek**, keeping tone, rhythm, and wide proportions consistent across writing systems.
+- **Localized forms** — Language-specific alternates for **Romanian & Moldovan** (comma-accented `Ș/ș`, `Ț/ț`), **Bulgarian & Serbian Cyrillic**, and **Turkic languages** (Azerbaijani, Crimean Tatar, Kazakh, Tatar, Turkish).
+- **Stylistic flexibility** — Four stylistic sets (`ss01`–`ss04`) offering single-storey `a` and `g`, a bisecting `Q`, and kinetic alternates for `a, e, g, s, G, S` without disrupting text color.
+- **True Small Caps** — Dedicated small-cap glyphs across Latin, Cyrillic, and Greek via OpenType (`smcp`, `c2sc`), plus a standalone [`HibanaSC-Regular.ttf`](./fonts/ttf/HibanaSC-Regular.ttf) for environments without OpenType support.
+- **Rich ligatures** — Standard `f`-ligatures alongside an extensive set of discretionary ligatures (`Th`, `Qu`, `Qy`, `ct`, `st`, `fb`, `fk`, `ft`, and more) for smoother joining behavior, plus historical long-`s` (`ſ`) ligatures.
+- **Figures & contextual time** — Proportional and tabular lining/oldstyle figures, slashed zero, arbitrary fractions, superscripts/subscripts, ordinals, and a contextual colon (`calt`) that optically centers between digits (e.g., `09:41:07`).
+- **Case-sensitive & fullwidth punctuation** — Uppercase-tuned diacritics and lining forms (`case`), plus fullwidth punctuation (`fwid`) for cleaner alignment alongside CJK text.
+
+### OpenType Features
+
+| Tag | Feature | Details |
+| :--- | :--- | :--- |
+| `locl` | Localized Forms | Bulgarian & Serbian Cyrillic, Romanian & Moldovan, and Turkic (`AZE`, `CRT`, `KAZ`, `TAT`, `TRK`) forms |
+| `ss01` | Single-Storey `a` | Alternate single-storey Latin `a` (with diacritics) and Cyrillic `а` |
+| `ss02` | Kinetic `a, e, g, s, G, S` | Expressive alternate letterforms for `a`, `e`, `g`, `s`, `G`, `S` and accented variants |
+| `ss03` | Bisecting `Q` | Alternate uppercase `Q` with a bisecting tail |
+| `ss04` | Single-Storey `g` | Alternate single-storey `g` and accented variants |
+| `smcp` / `c2sc` | Small Caps | Lowercase and uppercase to true Small Caps (Latin, Cyrillic, Greek) |
+| `liga` / `dlig` / `hlig` | Ligatures | Standard (`fi`, `fl`, `ff`, `ffi`, `ffl`), discretionary (`Th`, `Qu`, `ct`, `st`, extended `f`-pairs), and historical (`ſ`) ligatures |
+| `calt` | Contextual Alternates | Vertically centered colon between figures for timestamps and ratios (e.g., `09:41:07`) |
+| `lnum` / `onum` / `pnum` / `tnum` | Figure Styles | Lining, oldstyle, proportional, and tabular numerals |
+| `zero` / `frac` / `sups` / `subs` / `ordn` | Numeric & Scientific | Slashed zero, arbitrary fractions, superscripts, subscripts/inferiors (`sinf`), and ordinals |
+| `case` / `fwid` | Case & Fullwidth | Case-sensitive accents/figures and fullwidth punctuation |
+
 ## How to Use
 
 Download packaged builds from [Releases](https://github.com/pygmalion-y/hibana/releases), or grab individual files directly from this repository. You can also preview the typeface in [`Specimen.pdf`](./Specimen.pdf).
