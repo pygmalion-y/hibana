@@ -8,11 +8,11 @@
 
 1,480 glyphs · True Small Caps · 4 Stylistic Sets (`ss01`–`ss04`) · 26 OpenType features · SIL OFL 1.1 (free for personal & commercial use).
 
-[[https://img.shields.io/github/v/release/pygmalion-y/hibana?style=flat&color=18181b]](https://github.com/pygmalion-y/hibana/releases)
-[[https://img.shields.io/npm/v/%40fontsource%2Fhibana?label=fontsource&style=flat&color=18181b]](https://fontsource.org/fonts/hibana)
-[[https://img.shields.io/npm/dm/%40fontsource%2Fhibana?style=flat&color=18181b]](https://www.npmjs.com/package/@fontsource/hibana)
-[[https://img.shields.io/badge/License-SIL%20OFL%201.1-18181b.svg]](./OFL.txt)
-[[https://img.shields.io/github/stars/pygmalion-y/hibana?style=flat&color=18181b]](https://github.com/pygmalion-y/hibana/stargazers)
+[![GitHub release](https://img.shields.io/github/v/release/pygmalion-y/hibana?style=flat&color=18181b)](https://github.com/pygmalion-y/hibana/releases)
+[![Fontsource](https://img.shields.io/npm/v/%40fontsource%2Fhibana?label=fontsource&style=flat&color=18181b)](https://fontsource.org/fonts/hibana)
+[![npm downloads](https://img.shields.io/npm/dm/%40fontsource%2Fhibana?style=flat&color=18181b)](https://www.npmjs.com/package/@fontsource/hibana)
+[![License: SIL OFL 1.1](https://img.shields.io/badge/License-SIL%20OFL%201.1-18181b.svg)](./OFL.txt)
+[![GitHub stars](https://img.shields.io/github/stars/pygmalion-y/hibana?style=flat&color=18181b)](https://github.com/pygmalion-y/hibana/stargazers)
 
 **English** · [简体中文](./README.zh-CN.md)
 
