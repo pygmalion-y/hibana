@@ -1,7 +1,5 @@
 <h1 align="center">
-  <picture>
-    <img src="./hibana.svg" alt="hibana" title="hibana">
-  </picture>
+  <img src="./hibana.svg" alt="hibana" title="hibana">
 </h1>
 
 <p align="center">
@@ -49,11 +47,45 @@ Download packaged builds from [Releases](https://github.com/pygmalion-y/hibana/r
 | Use case | Files | Notes |
 | :--- | :--- | :--- |
 | **Desktop** | [`fonts/ttf/Hibana-Regular.ttf`](./fonts/ttf/Hibana-Regular.ttf), [`fonts/otf/Hibana-Regular.otf`](./fonts/otf/Hibana-Regular.otf) | Install via Font Book (macOS) or Fonts (Windows / Linux); [`HibanaSC-Regular.ttf`](./fonts/ttf/HibanaSC-Regular.ttf) provides standalone Small Caps |
-| **Web** | [`fonts/webfonts/Hibana-Regular.woff2`](./fonts/webfonts/Hibana-Regular.woff2), [`fonts/webfonts/Hibana-Regular.woff`](./fonts/webfonts/Hibana-Regular.woff) | Self-hosted web fonts (`woff2` primary, `woff` fallback) |
+| **Web** | [`fonts/webfonts/Hibana-Regular.woff2`](./fonts/webfonts/Hibana-Regular.woff2), [`fonts/webfonts/Hibana-Regular.woff`](./fonts/webfonts/Hibana-Regular.woff) | Self-hosted web fonts (`woff2` primary, `woff` fallback), or use via [Fontsource](https://fontsource.org/fonts/hibana) (`@fontsource/hibana`) |
 | **Source** | [`sources/hibana.glyphspackage`](./sources/hibana.glyphspackage), [`sources/Hibana-Regular.ufo`](./sources/Hibana-Regular.ufo), [`sources/config.yaml`](./sources/config.yaml) | Build reproducibly with `gftools builder sources/config.yaml` or open in Glyphs / RoboFont / FontForge |
 | **Specimen** | [`Specimen.pdf`](./Specimen.pdf) | Character set and layout preview |
 
 ### Web
+
+#### Via Fontsource
+
+*hibana* is available on [Fontsource](https://fontsource.org/fonts/hibana) ([npm](https://www.npmjs.com/package/@fontsource/hibana)); standalone Small Caps is also available as [`@fontsource/hibana-sc`](https://fontsource.org/fonts/hibana-sc).
+
+Install the package:
+
+```sh
+npm install @fontsource/hibana
+```
+
+Import once in your application's entry file:
+
+```js
+import '@fontsource/hibana';
+```
+
+Or load the stylesheet directly via jsDelivr CDN:
+
+```html
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/hibana@6.0.1/index.css" />
+```
+
+Apply the font family in CSS:
+
+```css
+body {
+  font-family: 'Hibana', sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+```
+
+#### Self-Hosted
 
 Host the `.woff2` and `.woff` files on your server and declare the font face in CSS:
 
@@ -66,15 +98,11 @@ Host the `.woff2` and `.woff` files on your server and declare the font face in 
   font-style: normal;
   font-display: swap;
 }
-
-body {
-  font-family: 'Hibana', sans-serif;
-}
 ```
 
 ## License
 
-*hibana* is released under the **[SIL Open Font License 1.1](./OFL.txt)** (also in [`LICENSE.md`](./LICENSE.md)). In short: use, modify, and share freely—just do not sell the font files by themselves.
+*hibana* is released under the **[SIL Open Font License 1.1](./OFL.txt)**. In short: use, modify, and share freely—just do not sell the font files by themselves.
 
 ### Permitted
 
@@ -86,7 +114,7 @@ body {
 ### Conditions
 
 - **No standalone resale** — font files (original or modified) cannot be sold by themselves, though you may sell designs or software that use or bundle them.
-- **Keep the license notice** — include the copyright notice and [`LICENSE.md`](./LICENSE.md) whenever redistributing or bundling the font.
+- **Keep the license notice** — include the copyright notice and [`OFL.txt`](./OFL.txt) whenever redistributing or bundling the font.
 - **Stay under OFL 1.1** — any modified version of the font must also be released under the SIL Open Font License 1.1.
 - **No implied endorsement** — do not use the author's name to promote or endorse modified versions without permission.
 

@@ -1,7 +1,5 @@
 <h1 align="center">
-  <picture>
-    <img src="./hibana.svg" alt="hibana" title="hibana">
-  </picture>
+  <img src="./hibana.svg" alt="hibana" title="hibana">
 </h1>
 
 <p align="center">
@@ -49,11 +47,45 @@ hibana 是一份在场证明。它即出于这种私心设计，是我的外化�
 | 使用场景 | 文件 | 说明 |
 | :--- | :--- | :--- |
 | **桌面端** | [`fonts/ttf/Hibana-Regular.ttf`](./fonts/ttf/Hibana-Regular.ttf)、[`fonts/otf/Hibana-Regular.otf`](./fonts/otf/Hibana-Regular.otf) | 下载后直接安装至系统字体库（macOS / Windows / Linux）；[`HibanaSC-Regular.ttf`](./fonts/ttf/HibanaSC-Regular.ttf) 为独立小型大写字母版本 |
-| **网页端** | [`fonts/webfonts/Hibana-Regular.woff2`](./fonts/webfonts/Hibana-Regular.woff2)、[`fonts/webfonts/Hibana-Regular.woff`](./fonts/webfonts/Hibana-Regular.woff) | 自托管 Web 字体（优先使用 `woff2`，`woff` 作为回退） |
+| **网页端** | [`fonts/webfonts/Hibana-Regular.woff2`](./fonts/webfonts/Hibana-Regular.woff2)、[`fonts/webfonts/Hibana-Regular.woff`](./fonts/webfonts/Hibana-Regular.woff) | 自托管 Web 字体（优先使用 `woff2`，`woff` 作为回退），或通过 [Fontsource](https://fontsource.org/fonts/hibana) 使用（`@fontsource/hibana`） |
 | **源文件 / 二次创作** | [`sources/hibana.glyphspackage`](./sources/hibana.glyphspackage)、[`sources/Hibana-Regular.ufo`](./sources/Hibana-Regular.ufo)、[`sources/config.yaml`](./sources/config.yaml) | 可运行 `gftools builder sources/config.yaml` 一键构建，或导入 Glyphs / RoboFont / FontForge 修改 |
 | **字样预览** | [`Specimen.pdf`](./Specimen.pdf) | 字符集与排版效果预览 |
 
 ### 网页使用
+
+#### 通过 Fontsource
+
+hibana 已上架 [Fontsource](https://fontsource.org/fonts/hibana)（[npm](https://www.npmjs.com/package/@fontsource/hibana)），独立小型大写字母版本亦提供 [`@fontsource/hibana-sc`](https://fontsource.org/fonts/hibana-sc)。
+
+安装包：
+
+```sh
+npm install @fontsource/hibana
+```
+
+在项目入口文件中引入一次：
+
+```js
+import '@fontsource/hibana';
+```
+
+或直接通过 jsDelivr CDN 引入样式表：
+
+```html
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/hibana@6.0.1/index.css" />
+```
+
+随后在 CSS 中应用字体：
+
+```css
+body {
+  font-family: 'Hibana', sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+```
+
+#### 自托管
 
 将 `.woff2` 与 `.woff` 文件部署至你的服务器，并在 CSS 中声明：
 
@@ -66,15 +98,11 @@ hibana 是一份在场证明。它即出于这种私心设计，是我的外化�
   font-style: normal;
   font-display: swap;
 }
-
-body {
-  font-family: 'Hibana', sans-serif;
-}
 ```
 
 ## 开源协议
 
-hibana 采用 **[SIL Open Font License 1.1](./OFL.txt)**（亦见 [`LICENSE.md`](./LICENSE.md)）协议发布。简而言之：你可以自由使用、修改和分享，但不得将字体文件本身单独售卖。
+hibana 采用 **[SIL Open Font License 1.1](./OFL.txt)** 协议发布。简而言之：你可以自由使用、修改和分享，但不得将字体文件本身单独售卖。
 
 ### 允许
 
@@ -86,7 +114,7 @@ hibana 采用 **[SIL Open Font License 1.1](./OFL.txt)**（亦见 [`LICENSE.md`]
 ### 条件
 
 - **禁止单独售卖字体文件** — 无论是原版还是修改后的字体文件，均不可单独出售；但可以出售使用该字体创作的设计作品或打包了该字体的软件。
-- **保留版权与协议声明** — 再次分发或打包字体时，须一并保留版权声明及 [`LICENSE.md`](./LICENSE.md) 协议文本。
+- **保留版权与协议声明** — 再次分发或打包字体时，须一并保留版权声明及 [`OFL.txt`](./OFL.txt) 协议文本。
 - **衍生版本延续 OFL 1.1** — 任何基于本字体修改的版本都必须继续采用 SIL Open Font License 1.1 协议发布。
 - **不得暗示作者背书** — 未经许可，不得使用原作者名义为修改版本做宣传或背书。
 
