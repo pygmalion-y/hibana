@@ -1,10 +1,52 @@
-<h1 align="center">
-  <img src="./hibana.svg" alt="hibana" title="hibana">
+<div align="center">
+
+<h1>
+  <img src="./hibana.svg" alt="hibana — 开源多语种无衬线字体" title="hibana" />
 </h1>
 
+**一款开源、较宽字宽的无衬线字体，支持拉丁扩展、西里尔文与希腊文。**
+
+1,480 个字形 · 真正的小型大写字母 · 4 组风格集（`ss01`–`ss04`）· 26 项 OpenType 特性 · SIL OFL 1.1（个人与商业免费使用）。
+
+[[https://img.shields.io/github/v/release/pygmalion-y/hibana?style=flat&color=18181b]](https://github.com/pygmalion-y/hibana/releases)
+[[https://img.shields.io/npm/v/%40fontsource%2Fhibana?label=fontsource&style=flat&color=18181b]](https://fontsource.org/fonts/hibana)
+[[https://img.shields.io/npm/dm/%40fontsource%2Fhibana?style=flat&color=18181b]](https://www.npmjs.com/package/@fontsource/hibana)
+[[https://img.shields.io/badge/License-SIL%20OFL%201.1-18181b.svg]](./OFL.txt)
+[[https://img.shields.io/github/stars/pygmalion-y/hibana?style=flat&color=18181b]](https://github.com/pygmalion-y/hibana/stargazers)
+
+[English](./README.md) · **简体中文**
+
+[字样预览](#字样预览) · [缘起](#缘起) · [字体特性](#字体特性) · [OpenType 特性](#opentype-特性一览) · [使用方式](#使用方式) · [开源协议](#开源协议) · [常见问题](#常见问题)
+
+</div>
+
+---
+
+## 字样预览
+
 <p align="center">
-  <a href="./README.md">English</a> · <strong>简体中文</strong>
+  <img src="./screenshots/specimen-showcase.png" alt="hibana 字体样张：展示拉丁扩展、西里尔文、希腊文、较宽比例、数字时间冒号与连字" width="100%" />
 </p>
+
+> **在线交互试打：** 前往 [hibana 字体展示页](https://pygmalion.xyz/typefaces/hibana#typeface-section-highlights) 实时测试风格集、连字与字形轮廓，或查看 [`Specimen.pdf`](./Specimen.pdf)。
+
+### 规格速览
+
+| 项目 | 详情 |
+| --- | --- |
+| **风格与字重** | 较宽字宽无衬线体 · **Regular**（视觉介于 Regular 与 Medium 之间）+ 独立小型大写字母（`HibanaSC-Regular`） |
+| **字形与语种** | **1,480 个字形**（743 个 Unicode 码位）· 拉丁扩展、西里尔文、希腊文 |
+| **OpenType 特性** | `locl`、`ss01`–`ss04`、`smcp`、`c2sc`、`liga`、`dlig`、`hlig`、`calt`、`lnum`、`onum`、`pnum`、`tnum`、`zero`、`frac`、`sups`、`subs`、`sinf`、`ordn`、`case`、`fwid` |
+| **提供格式** | 桌面端（`OTF`、`TTF`）、网页端（`WOFF2`、`WOFF`、Fontsource `@fontsource/hibana`）、源文件（`.glyphspackage`、`.ufo`） |
+| **开源协议** | [SIL Open Font License 1.1](./OFL.txt) — 个人、出版与商业项目均可免费使用 |
+
+## 适用场景
+
+- **多语种编辑与网页排版** — 在拉丁扩展、西里尔文与希腊文混排中保持统一的宽比例与视觉节奏，内置罗马尼亚语、摩尔多瓦语、保加利亚语、塞尔维亚语及突厥语系本地化字形（`locl`）。
+- **品牌设计、UI 与中西文混排** — 偏中粗的光学字重、自动垂直居中的时间冒号（`09:41:07`）以及全角标点（`fwid`），与中文、日文、韩文搭配时更协调。
+- **商业与开源软件项目** — 支持桌面安装、自托管 Web 字体或通过 `@fontsource/hibana` 一键引入，零授权费用。
+
+## 缘起
 
 > “如果我们的声音大得足以威胁到烟火，或许还有可能改变什么结果，但实际上我们的声音小得可怜，只有认真想听的人才听得见。”
 
@@ -42,7 +84,7 @@ hibana 是一份在场证明。它即出于这种私心设计，是我的外化�
 
 ## 使用方式
 
-你可以前往 [Releases 发布页](https://github.com/pygmalion-y/hibana/releases) 下载打包版本，或直接从本仓库获取所需文件。如需预览字体效果，可查看附带的 [`Specimen.pdf`](./Specimen.pdf) 字样。
+你可以前往 [Releases 发布页](https://github.com/pygmalion-y/hibana/releases) 下载打包版本，或直接从本仓库获取所需文件。
 
 | 使用场景 | 文件 | 说明 |
 | :--- | :--- | :--- |
@@ -53,11 +95,9 @@ hibana 是一份在场证明。它即出于这种私心设计，是我的外化�
 
 ### 网页使用
 
-#### 通过 Fontsource
+#### 通过 Fontsource（推荐）
 
 hibana 已上架 [Fontsource](https://fontsource.org/fonts/hibana)（[npm](https://www.npmjs.com/package/@fontsource/hibana)），独立小型大写字母版本亦提供 [`@fontsource/hibana-sc`](https://fontsource.org/fonts/hibana-sc)。
-
-安装包：
 
 ```sh
 npm install @fontsource/hibana
@@ -75,17 +115,20 @@ import '@fontsource/hibana';
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/hibana@6.0.1/index.css" />
 ```
 
-随后在 CSS 中应用字体：
+在 CSS 中应用字体（可按需开启风格集与等宽数字）：
 
 ```css
 body {
   font-family: 'Hibana', sans-serif;
   font-weight: 400;
   font-style: normal;
+  /* 可选：开启单层 a/g、贯通尾 Q 或等宽数字 */
+  font-feature-settings: "ss01" 0, "ss03" 0, "tnum" 1;
 }
 ```
 
-#### 自托管
+<details>
+<summary><strong>自托管 <code>@font-face</code></strong></summary>
 
 将 `.woff2` 与 `.woff` 文件部署至你的服务器，并在 CSS 中声明：
 
@@ -100,37 +143,41 @@ body {
 }
 ```
 
+</details>
+
 ## 开源协议
 
 hibana 采用 **[SIL Open Font License 1.1](./OFL.txt)** 协议发布。简而言之：你可以自由使用、修改和分享，但不得将字体文件本身单独售卖。
 
-### 允许
+| 允许 | 条件 |
+| :--- | :--- |
+| **个人与商业使用** — 可免费用于网站、Logo、品牌设计、印刷品及客户商业项目 | **禁止单独售卖字体文件** — 无论是原版还是修改版，均不可单独出售字体文件本身 |
+| **自由修改** — 可增补字符、调整字形曲线、优化间距或扩展多语言支持 | **保留版权与协议声明** — 再次分发或打包时须保留版权声明及 [`OFL.txt`](./OFL.txt) |
+| **嵌入与打包** — 可嵌入网页、PDF、App，或随开源及商业软件打包分发 | **衍生版本延续 OFL 1.1** — 修改版本须继续以 SIL OFL 1.1 协议发布 |
+| **自由分发** — 可分享原版或你的修改版本 | **不得暗示作者背书** — 未经许可不得使用原作者名义为修改版本背书 |
 
-- **个人与商业使用** — 可免费用于网站、Logo、品牌设计、印刷品及客户商业项目。
-- **自由修改** — 可增补字符、调整字形曲线、优化间距或扩展多语言支持。
-- **嵌入与打包** — 可嵌入网页、PDF、App，或随开源及商业软件一同打包分发。
-- **自由分发** — 可分享原版或你的修改版本。
+## 常见问题
 
-### 条件
+**可以用于公司网站或商业客户 Logo 设计吗？**
+可以，在 SIL OFL 1.1 协议下商业使用完全免费，你也可以正常出售使用该字体完成的设计作品。
 
-- **禁止单独售卖字体文件** — 无论是原版还是修改后的字体文件，均不可单独出售；但可以出售使用该字体创作的设计作品或打包了该字体的软件。
-- **保留版权与协议声明** — 再次分发或打包字体时，须一并保留版权声明及 [`OFL.txt`](./OFL.txt) 协议文本。
-- **衍生版本延续 OFL 1.1** — 任何基于本字体修改的版本都必须继续采用 SIL Open Font License 1.1 协议发布。
-- **不得暗示作者背书** — 未经许可，不得使用原作者名义为修改版本做宣传或背书。
+**可以打包进付费 App 或商业软件中吗？**
+可以。只要字体是作为产品的一部分打包（而非单独出售字体文件），并保留 [`OFL.txt`](./OFL.txt) 声明即可。
 
-<details>
-<summary>常见问题</summary>
-
-**可以用于公司网站或商业客户 Logo 设计吗？**  
-可以，商业使用完全免费，你也可以正常出售使用该字体完成的设计作品。
-
-**可以打包进付费 App 或商业软件中吗？**  
-可以。只要字体是作为产品的一部分打包（而非单独出售字体文件），并保留协议声明即可。
-
-**修改后可以发布到自己的开源项目里吗？**  
+**修改后可以发布到自己的开源项目里吗？**
 可以，保留原版权声明并继续以 SIL Open Font License 1.1 协议发布即可。
 
-**可以把字体打包成字体合集单独售卖吗？**  
+**可以把字体打包成字体合集单独售卖吗？**
 不可以。字体文件本身（无论原版或修改版）都不得单独售卖。
 
-</details>
+**如何在网页中启用小型大写字母或风格集（`ss01`–`ss04`）？**
+使用 `font-variant-caps: small-caps;`（或在不支持 OpenType 的场景下引入 `@fontsource/hibana-sc`），风格集可通过 `font-feature-settings: "ss01" 1, "ss04" 1;` 按需开启。
+
+**如何从源文件构建 hibana？**
+克隆仓库后执行 `gftools builder sources/config.yaml` 即可复现构建（详见 [CONTRIBUTING.md](./CONTRIBUTING.md)）。
+
+## 致谢与链接
+
+- **在线交互展示：** [pygmalion.xyz/typefaces/hibana](https://pygmalion.xyz/typefaces/hibana#typeface-section-highlights)
+- **作者与贡献者：** [AUTHORS.txt](./AUTHORS.txt) · [CONTRIBUTORS.txt](./CONTRIBUTORS.txt) · [CONTRIBUTING.md](./CONTRIBUTING.md)
+- **开源协议：** [SIL Open Font License 1.1](./OFL.txt)

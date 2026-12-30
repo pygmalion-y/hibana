@@ -1,10 +1,52 @@
-<h1 align="center">
-  <img src="./hibana.svg" alt="hibana" title="hibana">
+<div align="center">
+
+<h1>
+  <img src="./hibana.svg" alt="hibana — Open-source multilingual sans-serif typeface" title="hibana" />
 </h1>
 
+**An open-source, wide-proportioned sans-serif typeface for Latin Extended, Cyrillic, and Greek.**
+
+1,480 glyphs · True Small Caps · 4 Stylistic Sets (`ss01`–`ss04`) · 26 OpenType features · SIL OFL 1.1 (free for personal & commercial use).
+
+[[https://img.shields.io/github/v/release/pygmalion-y/hibana?style=flat&color=18181b]](https://github.com/pygmalion-y/hibana/releases)
+[[https://img.shields.io/npm/v/%40fontsource%2Fhibana?label=fontsource&style=flat&color=18181b]](https://fontsource.org/fonts/hibana)
+[[https://img.shields.io/npm/dm/%40fontsource%2Fhibana?style=flat&color=18181b]](https://www.npmjs.com/package/@fontsource/hibana)
+[[https://img.shields.io/badge/License-SIL%20OFL%201.1-18181b.svg]](./OFL.txt)
+[[https://img.shields.io/github/stars/pygmalion-y/hibana?style=flat&color=18181b]](https://github.com/pygmalion-y/hibana/stargazers)
+
+**English** · [简体中文](./README.zh-CN.md)
+
+[Specimen](#specimen) · [Story](#story) · [Features](#features) · [OpenType](#opentype-features) · [How to Use](#how-to-use) · [License](#license) · [FAQ](#faq)
+
+</div>
+
+---
+
+## Specimen
+
 <p align="center">
-  <strong>English</strong> · <a href="./README.zh-CN.md">简体中文</a>
+  <img src="./screenshots/specimen-showcase.png" alt="hibana typeface specimen showing Latin Extended, Cyrillic, Greek, wide proportions, contextual numerals, and ligatures" width="100%" />
 </p>
+
+> **Interactive preview:** Test live typing, stylistic sets, and glyph outlines on the [Hibana typeface page](https://pygmalion.xyz/typefaces/hibana#typeface-section-highlights), or open [`Specimen.pdf`](./Specimen.pdf).
+
+### At a Glance
+
+| Spec | Details |
+| --- | --- |
+| **Style & Weight** | Wide-proportioned sans-serif · **Regular** (optically tuned sub-medium) + standalone **Small Caps** (`HibanaSC-Regular`) |
+| **Glyphs & Scripts** | **1,480 glyphs** (743 Unicode codepoints) · Latin Extended, Cyrillic, Greek |
+| **OpenType Features** | `locl`, `ss01`–`ss04`, `smcp`, `c2sc`, `liga`, `dlig`, `hlig`, `calt`, `lnum`, `onum`, `pnum`, `tnum`, `zero`, `frac`, `sups`, `subs`, `sinf`, `ordn`, `case`, `fwid` |
+| **Formats** | Desktop (`OTF`, `TTF`), Web (`WOFF2`, `WOFF`, Fontsource `@fontsource/hibana`), Open Sources (`.glyphspackage`, `.ufo`) |
+| **License** | [SIL Open Font License 1.1](./OFL.txt) — Free for personal, editorial, and commercial projects |
+
+## Built For
+
+- **Multilingual editorial & web typography** — Unified wide proportions and optical rhythm across Latin Extended, Cyrillic, and Greek, with localized forms (`locl`) for Romanian, Moldovan, Bulgarian, Serbian, and Turkic languages.
+- **Branding, UI & CJK-Latin pairing** — Sub-medium optical weight, contextual centered time colons (`09:41:07`), and fullwidth punctuation (`fwid`) that align cleanly alongside Chinese, Japanese, and Korean text.
+- **Commercial & open-source products** — Ready for desktop design, self-hosted web apps, or one-command npm install via `@fontsource/hibana` with zero licensing fees.
+
+## Story
 
 > “If our voices were loud enough to threaten the fireworks, perhaps we could change something, but in reality our voices are pitifully small; only those who truly want to listen can hear them.”
 
@@ -42,7 +84,7 @@ Explore interactive previews of these highlights on the [Hibana typeface page](h
 
 ## How to Use
 
-Download packaged builds from [Releases](https://github.com/pygmalion-y/hibana/releases), or grab individual files directly from this repository. You can also preview the typeface in [`Specimen.pdf`](./Specimen.pdf).
+Download packaged builds from [Releases](https://github.com/pygmalion-y/hibana/releases), or grab individual files directly from this repository.
 
 | Use case | Files | Notes |
 | :--- | :--- | :--- |
@@ -53,11 +95,9 @@ Download packaged builds from [Releases](https://github.com/pygmalion-y/hibana/r
 
 ### Web
 
-#### Via Fontsource
+#### Via Fontsource (Recommended)
 
 *hibana* is available on [Fontsource](https://fontsource.org/fonts/hibana) ([npm](https://www.npmjs.com/package/@fontsource/hibana)); standalone Small Caps is also available as [`@fontsource/hibana-sc`](https://fontsource.org/fonts/hibana-sc).
-
-Install the package:
 
 ```sh
 npm install @fontsource/hibana
@@ -75,17 +115,20 @@ Or load the stylesheet directly via jsDelivr CDN:
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/hibana@6.0.1/index.css" />
 ```
 
-Apply the font family in CSS:
+Apply the font family (and optional OpenType stylistic sets) in CSS:
 
 ```css
 body {
   font-family: 'Hibana', sans-serif;
   font-weight: 400;
   font-style: normal;
+  /* Optional: enable single-storey a/g, bisecting Q, or tabular numerals */
+  font-feature-settings: "ss01" 0, "ss03" 0, "tnum" 1;
 }
 ```
 
-#### Self-Hosted
+<details>
+<summary><strong>Self-Hosted <code>@font-face</code></strong></summary>
 
 Host the `.woff2` and `.woff` files on your server and declare the font face in CSS:
 
@@ -100,37 +143,41 @@ Host the `.woff2` and `.woff` files on your server and declare the font face in 
 }
 ```
 
+</details>
+
 ## License
 
 *hibana* is released under the **[SIL Open Font License 1.1](./OFL.txt)**. In short: use, modify, and share freely—just do not sell the font files by themselves.
 
-### Permitted
+| Permitted | Conditions |
+| :--- | :--- |
+| **Personal & commercial use** — websites, logos, branding, print, and client work | **No standalone resale** — original or modified font files cannot be sold by themselves |
+| **Modification** — add glyphs, refine curves, adjust metrics, or extend scripts | **Keep the license notice** — include the copyright notice and [`OFL.txt`](./OFL.txt) when redistributing |
+| **Embedding & bundling** — embed in websites, PDFs, apps, or commercial software | **Stay under OFL 1.1** — derivative fonts must also be released under SIL OFL 1.1 |
+| **Redistribution** — share original or modified versions freely | **No implied endorsement** — do not use the author's name to endorse modified versions |
 
-- **Personal & commercial use** — websites, logos, branding, print, and client work.
-- **Modification** — add glyphs, refine curves, adjust metrics, or extend language coverage.
-- **Embedding & bundling** — embed in websites, PDFs, and apps, or bundle with open-source and commercial software.
-- **Redistribution** — share original or modified versions freely.
+## FAQ
 
-### Conditions
+**Can I use hibana on a commercial website or in client logo work?**
+Yes. Commercial use is completely free under SIL OFL 1.1, and you are free to sell design work created with the font.
 
-- **No standalone resale** — font files (original or modified) cannot be sold by themselves, though you may sell designs or software that use or bundle them.
-- **Keep the license notice** — include the copyright notice and [`OFL.txt`](./OFL.txt) whenever redistributing or bundling the font.
-- **Stay under OFL 1.1** — any modified version of the font must also be released under the SIL Open Font License 1.1.
-- **No implied endorsement** — do not use the author's name to promote or endorse modified versions without permission.
+**Can I bundle it inside a paid app or commercial software?**
+Yes, as long as the font is bundled as part of the product rather than sold standalone, and [`OFL.txt`](./OFL.txt) is included.
 
-<details>
-<summary>Frequently Asked Questions</summary>
-
-**Can I use hibana on a commercial website or in client logo work?**  
-Yes. Commercial use is completely free, and you are free to sell design work created with the font.
-
-**Can I bundle it inside a paid app or commercial software?**  
-Yes, as long as the font is bundled as part of the product rather than sold standalone, and the license notice is included.
-
-**Can I modify the font and publish my version in an open-source project?**  
+**Can I modify the font and publish my version in an open-source project?**
 Yes. Keep the original copyright notice and release your modified font under the SIL Open Font License 1.1.
 
-**Can I sell a font pack containing hibana?**  
+**Can I sell a font pack containing hibana?**
 No. The font files themselves cannot be sold on their own, whether original or modified.
 
-</details>
+**How do I enable Small Caps or Stylistic Sets (`ss01`–`ss04`) on the web?**
+Use `font-variant-caps: small-caps;` (or load `@fontsource/hibana-sc` for apps without OpenType support) and `font-feature-settings: "ss01" 1, "ss04" 1;` for stylistic alternates.
+
+**How do I build hibana from source?**
+Clone the repository and run `gftools builder sources/config.yaml` (see [CONTRIBUTING.md](./CONTRIBUTING.md)).
+
+## Credits & Links
+
+- **Interactive Showcase:** [pygmalion.xyz/typefaces/hibana](https://pygmalion.xyz/typefaces/hibana#typeface-section-highlights)
+- **Authors & Contributors:** [AUTHORS.txt](./AUTHORS.txt) · [CONTRIBUTORS.txt](./CONTRIBUTORS.txt) · [CONTRIBUTING.md](./CONTRIBUTING.md)
+- **License:** [SIL Open Font License 1.1](./OFL.txt)

@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+title: "hibana"
+message: "If you use or reference the hibana typeface in a publication, design system, or project, please cite it as below."
+type: software
+authors:
+  - family-names: Yang
+    given-names: Shichao
+    email: "atelier@pygmalion.xyz"
+    website: "https://pygmalion.xyz"
+repository-code: "https://github.com/pygmalion-y/hibana"
+url: "https://pygmalion.xyz/typefaces/hibana"
+license: OFL-1.1
+version: "26.001"
+keywords:
+  - typeface
+  - font
+  - sans-serif
+  - open-source-font
+  - opentype
+  - multilingual
+  - latin-extended
+  - cyrillic
+  - greek
+  - small-caps
+  - sil-ofl
